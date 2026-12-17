@@ -1,0 +1,99 @@
+{
+  "model": "TF-IDF + LogisticRegression",
+  "best_params": {
+    "clf__C": 10,
+    "clf__class_weight": "balanced",
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "cv_f1_macro_mean": 0.8441,
+  "cv_f1_macro_std": 0.0263,
+  "test_f1_macro": 0.8798,
+  "test_accuracy": 0.9137,
+  "test_f1_per_class": {
+    "negative": 0.8254,
+    "neutral": 0.9581,
+    "positive": 0.8559
+  },
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "matrix": [
+      [
+        52,
+        0,
+        9
+      ],
+      [
+        6,
+        263,
+        8
+      ],
+      [
+        7,
+        9,
+        98
+      ]
+    ]
+  },
+  "train_seconds": 0.1347,
+  "latency_single_ms_median": 0.402,
+  "latency_single_ms_p95": 0.498,
+  "latency_batch_ms_per_sentence": 0.0229,
+  "majority_baseline_f1_macro": 0.2533,
+  "top_terms": {
+    "negative": [
+      "down",
+      "decreased",
+      "fell",
+      "decreased to",
+      "down from",
+      "dropped",
+      "fall",
+      "lower",
+      "decreased by",
+      "drop",
+      "declined",
+      "fell by"
+    ],
+    "neutral": [
+      "is",
+      "be",
+      "and",
+      "the",
+      "and operating",
+      "approximately",
+      "will be",
+      "range",
+      "finland",
+      "will",
+      "includes",
+      "not"
+    ],
+    "positive": [
+      "increased",
+      "rose",
+      "up",
+      "grew",
+      "increase",
+      "up from",
+      "year",
+      "positive",
+      "rose to",
+      "increased by",
+      "to",
+      "our"
+    ]
+  },
+  "environment": {
+    "python": "3.10.12",
+    "sklearn": "1.7.2",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+  }
+}
