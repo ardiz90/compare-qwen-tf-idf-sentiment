@@ -4,7 +4,7 @@ Can a small LLM running locally, with **no training** (zero-shot), classify the 
 better than a classic TF-IDF + logistic regression model trained on labelled data? And at what cost in latency,
 memory and energy?
 
-> Work in progress. Results and analysis will be added here.
+
 
 ## Data
 [Financial PhraseBank](https://huggingface.co/datasets/takala/financial_phrasebank) (Malo et al., 2014),
