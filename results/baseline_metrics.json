@@ -42,10 +42,10 @@
       ]
     ]
   },
-  "train_seconds": 0.1347,
-  "latency_single_ms_median": 0.402,
-  "latency_single_ms_p95": 0.498,
-  "latency_batch_ms_per_sentence": 0.0229,
+  "train_seconds": 0.3591,
+  "latency_single_ms_median": 0.585,
+  "latency_single_ms_p95": 0.822,
+  "latency_batch_ms_per_sentence": 0.027,
   "majority_baseline_f1_macro": 0.2533,
   "top_terms": {
     "negative": [
@@ -92,8 +92,8 @@
     ]
   },
   "environment": {
-    "python": "3.10.12",
-    "sklearn": "1.7.2",
-    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+    "python": "3.12.10",
+    "sklearn": "1.10.0",
+    "platform": "Windows-11-10.0.26300-SP0"
   }
 }

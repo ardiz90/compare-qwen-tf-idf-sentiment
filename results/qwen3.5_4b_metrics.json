@@ -1,0 +1,58 @@
+{
+  "model": "qwen3.5:4b",
+  "n_test": 452,
+  "num_ctx": 1024,
+  "test_f1_macro": 0.918,
+  "test_accuracy": 0.9115,
+  "test_f1_per_class": {
+    "negative": 0.9677,
+    "neutral": 0.9225,
+    "positive": 0.8636
+  },
+  "n_invalid": 0,
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "matrix": [
+      [
+        60,
+        1,
+        0
+      ],
+      [
+        3,
+        238,
+        36
+      ],
+      [
+        0,
+        0,
+        114
+      ]
+    ]
+  },
+  "latency_ms_median": 243.8,
+  "latency_ms_p95": 286.0,
+  "latency_ms_mean": 248.7,
+  "total_seconds": 112.4,
+  "load_plus_first_call_seconds": 10.3,
+  "prompt_tokens_mean": 181.2,
+  "output_tokens_mean": 8.0,
+  "prompt_eval_ms_mean": 128.1,
+  "eval_ms_mean": 107.6,
+  "ollama_size_gb": 7.73,
+  "ollama_size_vram_gb": 7.73,
+  "vram_fraction": 1.0,
+  "context_length": 2048,
+  "gpu_power_w_mean": 75.1,
+  "gpu_mem_used_mib_max": 5919,
+  "gpu_util_pct_mean": 80.4,
+  "gpu_samples": 112,
+  "gpu_energy_kwh": 0.002346,
+  "gpu_energy_kwh_per_1000_sentences": 0.005189,
+  "electricity_eur_per_kwh_assumed": 0.3,
+  "cost_eur_per_1000_sentences": 0.001557
+}

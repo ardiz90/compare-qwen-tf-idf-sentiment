@@ -1,0 +1,4 @@
+model,f1_macro,accuracy,f1_negative,f1_neutral,f1_positive,latency_ms_median,latency_ms_p95,invalid,vram_gb,wh_per_1000
+TF-IDF + LogReg,0.8798,0.9137,0.8254,0.9581,0.8559,0.585,0.822,0,0.0,
+qwen3.5:2b (zero-shot),0.9068,0.9181,0.8971,0.9381,0.8851,217.5,331.3,0,6.97,4.65
+qwen3.5:4b (zero-shot),0.918,0.9115,0.9677,0.9225,0.8636,243.8,286.0,0,7.73,5.19

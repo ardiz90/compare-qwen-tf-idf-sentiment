@@ -1,0 +1,737 @@
+sentence,label_name,pred,raw,wall_ms,load_ms,prompt_tokens,prompt_eval_ms,output_tokens,eval_ms
+Finnish metal products company Componenta Oyj net profit rose to 26.1 mln euro ( $ 35.9 mln ) for the first quarter of 2007 from 5.3 mln euro ( $ 7.3 mln ) for the same period of 2006 .,positive,positive,"{""sentiment"": ""positive""}",151.20350000142935,9.9247,213,63.785,8,70.285
+"The company has decided to stop the operations of Ruukki Construction Division in Latvia and Lithuania , and concentrate the production and logistics in Parnu , Estonia in 2009 .",neutral,negative,"{
+  ""sentiment"": ""negative""
+}",183.4426000023086,6.925,187,56.019,13,114.652
+"In September alone , the market declined by 10.2 percent year-on-year to 19.28 million liters .",negative,negative,"{""sentiment"": ""negative""}",139.66029999937746,6.2527,176,58.88,8,68.972
+"Harold W. Young is an independent broker working closely with several retailers including Ahold USA , Market Basket , CVS , BJ 's Wholesale Club , Hannaford and Cumberland Farms .",neutral,neutral,"{""sentiment"": ""neutral""}",149.20540000093752,7.4868,185,61.386,8,73.3
+"Earnings per share ( EPS ) amounted to EUR0 .98 , up from the loss of EUR0 .02 .",positive,positive,"{""sentiment"": ""positive""}",153.34359999906155,9.0028,175,69.029,8,69.84
+"Helsinki on October 22 , 2008 SSH COMMUNICATIONS SECURITY CORP Board of Directors For further information , please contact : Tomi Laamanen , Chairman , tel. +358 0 400 609 544 Distribution : NASDAQ OMX Helsinki Ltd. .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",186.24699999782024,6.9571,215,59.629,13,114.182
+"The Tecnomen Convergent Charging solution includes functionality for prepaid and post-paid billing , charging and rating of voice calls , video calls , raw data traffic and any type of content services in both mobile and fixed networks .",neutral,neutral,"{""sentiment"": ""neutral""}",140.26079999894137,6.7981,191,57.922,8,70.287
+Net sales of the Vegetable Oil Business rose to EUR 10.6 mn from EUR 10.1 mn .,positive,positive,"{""sentiment"": ""positive""}",180.11330000081216,8.0014,174,99.932,8,66.584999
+"The objective is that trading in the shares will commence on May 2 , 2007 .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",191.3526999996975,8.9195,170,56.836,13,119.868
+"The deal includes all rental equipment and related merchandise , the rental contract of the depot and two employees , the company said .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",193.8319999972009,8.8763,173,58.055,13,121.564
+The parties have agreed not to disclose the transaction value .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",181.5887999982806,7.0336,160,53.427,13,116.37
+"Our key geographical markets are Europe , Russian Federation , Middle-East , South-Africa and Japan .",neutral,neutral,"{""sentiment"": ""neutral""}",136.93769999736105,7.9771,168,55.6,8,68.673
+The office space will rise above the remodeled Cannon Street underground station .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",195.23190000109025,7.2353,163,61.327,13,121.318
+"Operating profit of Kauppalehti group rose to EUR 1.5 mn from EUR 1.3 mn , and that of Marketplaces to EUR 1.3 mn from EUR 1.0 mn in the third quarter of 2006 .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",223.78530000059982,8.4844,203,98.65,13,111.837
+"In the fourth quarter of 2006 , OKO Banks expects the operating environment for Banking and Investment Services to remain similar to that in January-September 2006 .",neutral,neutral,"{""sentiment"": ""neutral""}",146.71950000047218,6.3186,187,66.176,8,68.248
+The new SEPA cads will replace Finnish bank cards .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",183.43219999951543,7.9349,161,53.408,13,116.626
+"ADP News - Feb 25 , 2009 - Finnish printed circuit board PCB maker Aspocomp Group Oyj HEL : ACG1V said today it swung to a net profit of EUR 300,000 USD 385,000 for 2008 versus a net loss of EUR 65.3 million",positive,positive,"{
+  ""sentiment"": ""positive""
+}",193.81570000041393,13.0809,227,61.677,13,113.659
+"Incap , headquartered in Oulu , Finland , is a electronics contract manufacturer with some 750 employees in Finland , Estonia and India .",neutral,neutral,"{""sentiment"": ""neutral""}",146.53510000061942,9.0027,178,64.116,8,68.491
+"Janis Arbidans , CEO of YIT Celtnieciba , said the company was focusing on housing and real estate development market .",neutral,neutral,"{""sentiment"": ""neutral""}",141.5024000016274,9.6751,177,56.015,8,70.543
+"Raute reported a loss per share of EUR0 .86 for the first half of 2009 , against EPS of EUR0 .74 in the corresponding period of 2008 .",negative,negative,"{""sentiment"": ""negative""}",149.22350000051665,7.428,192,63.854,8,72.851
+Shuweihat 2 got under way in July 2008 when the project was awarded to desalination and power contractors .,neutral,neutral,"{""sentiment"": ""neutral""}",154.17019999949844,8.5216,177,64.071,8,75.452
+"There will be return flights from Stuttgart every morning , as well as evening departures on Thursdays , Fridays and Sundays .",neutral,neutral,"{""sentiment"": ""neutral""}",136.7376999987755,7.9942,173,55.053,8,68.598
+"According to Atria 's President and CEO Matti Tikkakoski , the company 's Swedish operations significantly improved in the first quarter .",positive,positive,"{""sentiment"": ""positive""}",136.96709999931045,6.8656,179,55.957,8,69.353
+"Finnish electronics contract manufacturer Scanfil reports net sales of EUR 58.9 mn in the second quarter of 2007 , down from EUR 62.4 mn a year earlier .",negative,negative,"{""sentiment"": ""negative""}",184.47769999693264,8.2855,190,104.059,8,66.93
+Kesko has previously published a stock exchange release concerning the deal on 7 February 2007 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",191.14270000136457,11.0232,171,58.397,13,116.334
+Ruukki 's order book at the end of 2010 was 30 % up year-on-year and 10 % up quarter-on-quarter .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",236.43499999889173,6.857,184,106.283,13,117.932
+"`` The enterprise value of the Fray Bentos pulp mill and Forestal Oriental totals approximately euro1 .6 billion , '' UPM said .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",191.1327000016172,6.9002,178,56.304,13,122.918
+These measures are expected to produce annual cost savings of EUR 1.5 million starting in 2007 .,positive,positive,"{""sentiment"": ""positive""}",149.41459999681683,7.5181,173,63.685,8,73.212
+"Currently Glaston employs approximately 1,500 persons .",neutral,neutral,"{""sentiment"": ""neutral""}",134.08479999998235,6.9415,163,53.023,8,68.848
+"Ragutis , which is based in Lithuania 's second-largest city Kaunas , boosted its sales last year 22.3 per cent to 36.4 million liters .",positive,positive,"{""sentiment"": ""positive""}",137.27300000027753,6.348,187,57.248,8,68.581
+"Customers wave cards in front of the reader to make payments , similar to `` touch and go '' cards used in transport systems .",neutral,neutral,"{""sentiment"": ""neutral""}",145.7375999998476,6.4089,174,65.703999,8,68.477
+"BasWare 's CEO Ilkka Sihvo comments in conjunction with the Interim Report : `` As a whole , BasWare succeeded well in the second quarter of 2007 .",positive,positive,"{""sentiment"": ""positive""}",148.3470999992278,8.4202,188,65.311,8,68.692
+"The share capital of Biotie Therapies Corp. constitutes 90,211,860 shares in the aggregate and the number of voting rights attached to the shares amounts to 90,211,860 .",neutral,neutral,"{""sentiment"": ""neutral""}",138.11259999783942,6.5215,201,58.947,8,67.746
+"Consolidated operating profit excluding one-off items was EUR 30.6 mn , up from EUR 29.6 mn a year earlier .",positive,positive,"{""sentiment"": ""positive""}",137.6657000000705,7.341,179,54.092,8,69.288
+"In Penttil+ñ 's vision , the most important reason for the transaction is Russia .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",191.28009999985807,7.9469,168,64.453999,13,114.049
+"Established in 1989 , CapMan manages Nordic buyout , mezzanine , technology , life science and real estate funds with approximately EURO 3 billion $ 4 billion in total capital .",neutral,neutral,"{""sentiment"": ""neutral""}",139.13070000126027,8.2783,190,57.461,8,68.348
+It estimates the operating profit to further improve from the third quarter .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",178.65940000046976,6.3123,162,53.97,13,113.71
+25 November 2010 - Finnish paints and coatings company Tikkurila Oyj ( HEL : TIK1V ) said today that Finnish state-owned investment company Solidium Oy sold its 14.7 % stake in the company for a total of EUR98m .,neutral,neutral,"{""sentiment"": ""neutral""}",160.05109999969136,7.8231,210,72.444,8,74.641
+"Its customers include local companies Slo Oy , Kiilto Oy , Toptronics Oy , Normark Suomi Oy , Pellonpaja Oy and Mansner Oy .",neutral,neutral,"{""sentiment"": ""neutral""}",137.59639999989304,7.7581,182,56.425,8,68.121
+"Under the deal , Know IT will pay SEK90m ( USD12 .8 m-EUR8 .6 m ) in cash and stock .",neutral,neutral,"{""sentiment"": ""neutral""}",158.7945999999647,7.3961,180,70.556,8,75.891
+"Finnish construction group Lemminkainen Oyj HEL : LEM1S said today it has won a contract to provide technical services for the Nevsky Centre shopping mall to be opened in November in St Petersburg , Russia .",positive,positive,"{""sentiment"": ""positive""}",140.00809999924968,9.0143,193,56.905,8,68.116
+"To check them out or to make a bid they will be in the Deka Showroom , Fortitude Valley .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",181.85079999966547,6.288,172,57.321,13,113.35
+The company also said that in Poland a profitability program has been launched at the Oborniki steel frame and sandwich panel plant .,positive,neutral,"{
+  ""sentiment"": ""neutral""
+}",184.22329999884823,7.9636,174,56.614,13,115.007
+"ADP News - Nov 6 , 2008 - Finnish retail software developer Aldata Solution Oyj OMX : ALD1V said today that it swung to a net profit of EUR 2.1 million USD 2.7 m for the first nine months of 2008 versus a net loss of EU",positive,positive,"{""sentiment"": ""positive""}",154.39450000121724,7.044,217,69.082,8,73.731
+"These financing arrangements will enable the company to ensure , in line with its treasury policy , that it has sufficient financial instruments at its disposal for its potential capital requirements .",positive,neutral,"{""sentiment"": ""neutral""}",137.4336000008043,6.9088,181,57.483,8,68.585
+"Both operating profit and net sales for the nine-month period increased , respectively by 26.6 % and 3.4 % , as compared to the corresponding period in 2006 .",positive,positive,"{""sentiment"": ""positive""}",137.31929999994463,6.393,190,56.974,8,69.004
+Fortum had previously bought the state-held stake in TGK-10 from RAO UES during its reform .,neutral,neutral,"{""sentiment"": ""neutral""}",146.23869999923045,6.8562,173,56.19,8,77.625
+"Founded in 1985 , Quatrocon 's clientele consists of public sector builders , central trading companies and major construction firms .",neutral,neutral,"{""sentiment"": ""neutral""}",179.3574000002991,8.0544,177,98.943,8,66.534
+Almost two thirds of Olvi 's net sales come from outside Finland .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",194.7413999987475,8.9062,164,64.947,13,115.943
+"The contract incorporates a Convergent Charging rating solution for voice and data , which includes Internet , GPRS , SMS , MMS and WAP .",neutral,neutral,"{""sentiment"": ""neutral""}",148.8238000019919,6.358,178,63.176,8,74.173
+Peigs www.peigs.se will become part of Sardus Latta Maltider Light Meals unit .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",189.30550000004587,8.4345,170,54.71,13,121.389
+Terms were not disclosed .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",177.04850000154693,7.5007,154,50.289,13,114.594
+These moderate but significant changes resulted in a significant 24-32 % reduction in the estimated CVD risk .,positive,positive,"{""sentiment"": ""positive""}",136.10330000301474,6.7734,173,55.32,8,69.175
+The economic occupancy rate of Sponda 's property portfolio rose to 91.2 % from 88.8 % in 2006 .,positive,positive,"{""sentiment"": ""positive""}",134.9188000021968,6.8699,183,55.04,8,68.274
+"Glaston 's own glass processing unit , Tamglass Glass Processing , is a manufacturer of high quality safety glass products operating in Finland .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",189.24820000029285,6.3883,177,54.635,13,122.977
+"The flagship will open this fall in Manhattan 's Flatiron District in the `` Toy Building , '' at 200 Fifth Avenue .",neutral,neutral,"{""sentiment"": ""neutral""}",138.27540000056615,8.2871,177,52.375,8,73.096
+"Proline Plus is available in both adjustable single and multichannel models and fixed volume single-channel models , in volume ranges from 0.1 micro litres to 10 ml .",neutral,neutral,"{""sentiment"": ""neutral""}",144.27209999848856,6.8286,186,62.042,8,70.384
+"In July-September 2009 , Konecranes ' sales decreased to EUR 368.7 mn from EUR 520.4 mn in July-September 2008 .",negative,negative,"{""sentiment"": ""negative""}",170.69199999968987,6.8167,194,92.117,8,67.122
+"Food sales totalled EUR 323.5 mn in October 2009 , representing a decrease of 5.5 % from October 2008 .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",186.8467000022065,8.4379,186,54.975,13,117.871
+An international conference call and audio webcast concerning the financial result January-March 2010 will begin at 14.00 EET .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",194.4723000015074,8.5585,181,61.891,13,118.261
+"The huge bridge girders will be delivered to the site from our plant in Ylivieska , Finland .",neutral,neutral,"{""sentiment"": ""neutral""}",136.72719999885885,8.5283,172,54.365,8,69.264
+"The most significant capital expenditure items were in the global enterprise resource planning ERP project , product development and production machines .",neutral,neutral,"{""sentiment"": ""neutral""}",135.10089999908814,7.9164,171,53.878,8,68.662
+The company said that sales in the three months to the end of March slid to EUR86 .4 m US$ 113.4 m from EUR91 .2 m last year .,negative,negative,"{""sentiment"": ""negative""}",145.21899999817833,7.91,190,57.036,8,75.697
+"Operating profit totaled EUR 6.7 mn , down from EUR 7.2 mn in the corresponding period in 2005 .",negative,negative,"{""sentiment"": ""negative""}",188.78140000015264,8.4719,178,102.83,8,72.137
+"These products include Personal Communications products such as mobile phones and their parts , Home Communications products such as set-top boxes and electronics for flat panel TVs as well as Communications Networks products such as base-stations , tower-top amplifiers , and microwave systems .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",198.0677999999898,8.4527,198,63.558,13,119.813
+` Nordic infrastructure construction is one of our strategic growth areas .,neutral,positive,"{
+  ""sentiment"": ""positive""
+}",220.90699999898789,7.5004,161,92.248,13,116.091
+In 2008 Stockmann earned 3.398 million lats in profit on 48.012 million lats in turnover .,neutral,positive,"{""sentiment"": ""positive""}",134.27510000110487,6.2975,183,53.837,8,69.034
+"In the second quarter of 2010 , Raute 's net loss narrowed to EUR 123,000 from EUR 1.5 million in the same period of 2009 .",positive,negative,"{""sentiment"": ""negative""}",153.30309999990277,7.1356,195,64.553,8,75.008
+Marimekko is considering further measures in the matter .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",190.43100000271806,7.9207,161,60.065,13,116.831
+The EA Reng group posted sales of approximately 84 million kroons for 2007 .,neutral,positive,"{""sentiment"": ""positive""}",136.93599999896833,7.4766,171,54.811,8,69.425
+"128,538 shares can still be subscribed for with Series E share options , max .",neutral,neutral,"{""sentiment"": ""neutral""}",138.84820000021136,8.4593,171,53.707,8,71.346
+The deal means that ten persons in three countries will transfer to Tieto .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",182.47690000134753,8.0238,164,52.537,13,117.082
+"In the fourth quarter of 2008 , net sales decreased to EUR 121.4 mn from EUR 165.5 mn in the fourth quarter of 2007 .",negative,negative,"{""sentiment"": ""negative""}",175.30499999702442,6.9593,192,94.38,8,68.689
+"The order comprises four ball mills , which will be organized in two different streams for treating ore in the Pilanesberg platinum mine .",neutral,positive,"{""sentiment"": ""positive""}",140.51570000083302,8.4787,175,55.206,8,71.562
+Rihko started to manage Raisio 's Benecol business in summer 2006 after heading tobacco company Altadis ' European operations .,neutral,neutral,"{""sentiment"": ""neutral""}",135.41040000200155,6.9496,180,53.958,8,69.211
+Both the net sales and operating profit were record high in the company 's history .,positive,positive,"{""sentiment"": ""positive""}",136.42199999958393,6.884,166,54.881,8,69.447
+"Copper , lead and nickel also dropped ... HBOS ( HBOS ) plummeted 20 % to 70.3 pence after saying this year+ó ??",negative,negative,"{""sentiment"": ""negative""}",142.67589999872143,6.8448,184,55.071,8,74.198
+"Poyry is a global consulting and engineering firm focusing on the energy , forest industry and infrastructure & environment sectors .",neutral,neutral,"{""sentiment"": ""neutral""}",166.0185000000638,12.2089,172,67.651,8,77.655
+Viking Line manages well with its current ferries .,positive,positive,"{""sentiment"": ""positive""}",159.41010000096867,9.9608,159,61.664,8,80.205
+"Rohwedder Group is an automotive supplies , telecommunications and electronics industry provider for customers in Europe , North America and Asia .",neutral,neutral,"{""sentiment"": ""neutral""}",168.11980000056792,9.6429,173,68.08,8,80.82
+Its market share is 6 percent according to AC Nielsen 's 2008 data .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",236.5408000005118,9.1648,169,101.306,13,119.537
+Another firm Air Liquide was exempted because it left the market in 1998 .,neutral,neutral,"{""sentiment"": ""neutral""}",137.61169999997946,8.4957,169,55.19,8,69.042
+"According to Finnish FIM Bank , Alpro 's price would be around EUR 100mn-150mn .",neutral,neutral,"{""sentiment"": ""neutral""}",140.7383999976446,7.9178,176,57.373,8,69.689
+"Finnish silicon wafer technology company Okmetic Oyj ( OMX Helsinki : OKM1V ) reported on Thursday ( 7 August ) an operating profit of EUR5 .3 m for the period January-June 2008 , up from EUR3 .3 m in the corresponding period in 2007 .",positive,positive,"{""sentiment"": ""positive""}",144.69559999997728,7.9807,215,61.846,8,68.35
+"Both operating profit and net sales for the 12-month period increased , respectively from EUR4 .7 m and EUR26 .7 m , as compared to 2004 .",positive,positive,"{""sentiment"": ""positive""}",142.53420000022743,7.8132,188,59.63,8,69.297
+"Sales in Finland decreased by 10.5 % in January , while sales outside Finland dropped by 17 % .",negative,negative,"{""sentiment"": ""negative""}",140.1893000002019,9.4412,174,55.094,8,69.515
+`` Demand for sports equipment was good in 2005 .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",222.2342999993998,6.8455,163,96.003,13,114.307
+"The new company , DiaPol S.r.l. , would manufacture tools meant for glass and stone pre-processing .",neutral,neutral,"{""sentiment"": ""neutral""}",155.60720000212314,6.5086,171,67.302,8,76.375
+Orion Pharma 's operating profit increased by 42.5 % from 2004 .,positive,positive,"{""sentiment"": ""positive""}",174.57920000015292,8.9588,170,92.971,8,67.452
+"Finland-based Elcoteq SE , a privately held provider of electronics manufacturing services to communications companies , said Thursday it signed a long-term manufacturing supply deal with communications equipment company Andrew Corp. .",positive,positive,"{""sentiment"": ""positive""}",139.14629999999306,6.3123,187,57.227,8,70.073
+"The latest result included per-share charges of 5 cents for stock compensation , 1 cent for research and development and 1 cent for strategic investments .",neutral,neutral,"{""sentiment"": ""neutral""}",137.51290000072913,8.428,179,56.624,8,67.466
+Finnish handling systems company Cargotec Oyj ( HEL : CGCBV ) said today that it won a EUR 13 million ( USD 16.6 m ) contract to deliver MacGregor hatch covers for ships ordered by Norwegian shipowner Grieg Shipping .,positive,positive,"{""sentiment"": ""positive""}",155.47140000126092,6.8396,204,69.331,8,73.848
+Mr K.R. Vasantha has been appointed Managing Director of Incap Contract Manufacturing Services Pvt. Ltd. .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",184.85470000086934,8.8778,172,56.213,13,115.062
+Combined net sales in 2006 were $ 27 million and EBITDA was $ 13.7 million .,neutral,neutral,"{""sentiment"": ""neutral""}",172.28830000021844,6.8408,177,94.59,8,65.646
+Finnish waste management and cleaning group Lassila & Tikanoja Oyj ( L&T ) net profit went down to 32.2 mln euro ( $ 47.7 mln ) for 2007 from 35.3 mln euro ( $ 52.3 mln ) for 2006 .,negative,negative,"{""sentiment"": ""negative""}",139.0248000025167,6.8679,218,60.443,8,67.211
+"- The Group -¦ s profit before taxes was EUR 0,2 7,8 million .",neutral,neutral,"{""sentiment"": ""neutral""}",139.04809999803547,7.3177,170,57.053,8,68.983
+"The report goes on to provide detailed profiles of ten leading European specialty chemicals companies , and brief profiles of other major players .",neutral,neutral,"{""sentiment"": ""neutral""}",136.91459999972722,7.3168,173,56.312,8,67.767
+"( ADP News ) - Feb 6 , 2009 - Finnish fishing tackle company Rapala VMC Corp ( HEL : RAP1V ) said today its net profit rose to EUR 19.2 million ( USD 24.6 m ) for 2008 from EUR 17.5 million for 2007 .",positive,positive,"{""sentiment"": ""positive""}",141.64209999944433,7.8791,225,59.985,8,68.449
+The company confirmed its estimate for lower revenue for the whole 2009 than the year-ago EUR93 .9 m as given in the interim report on 5 August 2009 .,negative,negative,"{""sentiment"": ""negative""}",138.91370000055758,8.4635,192,57.073,8,68.052
+EPS grew to 0.04 eur from 0.02 eur .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",229.551000000356,6.264,166,103.522,13,114.618
+"Companies evaluated in the report include Aladdin , CA , F-Secure , Kaspersky , Marshal , McAfee , Microsoft , Panda , Proofpoint , Sophos , Symantec , Trend Micro , Tumbleweed , and Websense .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",198.22389999899315,6.9215,198,70.659,13,115.301
+The customers will have an access to integrated propeller and gear packages from one source .,neutral,positive,"{""sentiment"": ""positive""}",152.0901000003505,6.9676,166,69.902,8,69.808
+"The operating loss amounted to EUR 0.8 mn , compared to a profit of EUR 3.9 mn a year earlier .",negative,negative,"{""sentiment"": ""negative""}",140.638000000763,8.4454,176,55.677,8,70.501
+Aldata said that there are still a number of operational aspects to be defined between it and Microsoft and further details of the product and market initiatives resulting from this agreement will be available at a later date .,neutral,neutral,"{""sentiment"": ""neutral""}",137.50760000039008,8.0368,189,55.373,8,68.544
+The center will be built in the Kapuli district of Mantsala beside the Hanko-Mantsala-Porvoo road near the new direct rail link between Lahti and Jarvenpaa .,neutral,neutral,"{""sentiment"": ""neutral""}",139.24839999890537,7.3942,190,55.953,8,70.177
+"Seller is the Finnish Elcoteq Group , the largest European electronics manufacturing services company .",neutral,neutral,"{""sentiment"": ""neutral""}",194.83340000078897,6.7803,167,105.844,8,77.023
+"( ADP News ) - Dec 11 , 2008 - Finnish construction and engineering company Outotec Oyj ( OMX : OTE1V ) said today it won a EUR 28 million ( USD 36.8 m ) order to expand the phosphate concentrator in Siilinjarvi of Norwegian minera",positive,positive,"{""sentiment"": ""positive""}",164.00729999804753,7.5069,217,71.741,8,78.998
+"Operating profit fell to EUR 35.4 mn from EUR 68.8 mn in 2007 , including vessel sales gain of EUR 12.3 mn .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",237.69960000208812,8.579,188,108.14,13,115.751
+"New Chairman of the Board of Directors , Mr Chaim Katzman , will give a presentation and answer questions .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",184.8299000012048,6.4306,171,56.182,13,116.29
+"The 2500-passenger ferry will have dimensions of 185 m length overall , 170 m length between perpendiculars , 27.70 m breadth and 6.55 m design draught .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",241.61219999950845,7.3969,199,110.199,13,117.688
+"Vehvilainen , who is currently the chief operating officer at Nokia Siemens Networks , will join Finnair on 5 January 2010 and take over as CEO effective 1 February 2010 .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",205.03259999895818,9.6488,193,62.016,13,127.634
+Cash flow from operations rose to EUR 52.7 mn from EUR 15.6 mn in 2007 .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",219.70499999952153,8.0207,177,94.904,13,112.095
+A paper mill in the central Maine town of Madison soon will have a new owner .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",200.00819999768282,7.5181,166,65.150999,13,122.208
+"International sales rose by 59.8 % to EUR 1,244.4 mn .",positive,positive,"{""sentiment"": ""positive""}",143.94040000115638,6.911,171,58.966,8,73.204
+Eriikka S+Âderstr+Âm has previously held several positions in finance and control at Nokia Networks including acting as the Business Group Controller and having the corporate controller position at Nokia Siemens Networks .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",195.29200000033597,8.447,190,67.634,13,114.116
+QPR ProcessGuide is available as a system solution with centralized storage and management of process content as well as a standalone desktop version ; QPR ProcessGuide Xpress .,neutral,neutral,"{""sentiment"": ""neutral""}",143.9140000002226,5.8184,182,65.149,8,67.661
+The company is listed on the Nordic Exchange in Helsinki .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",196.9232000010379,8.5326,160,62.872,13,120.635
+"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",189.9687000004633,6.1743,236,65.052,13,113.404
+The company said that the results of the third quarter do not include non-recurring items .,neutral,neutral,"{""sentiment"": ""neutral""}",138.59260000026552,8.404,167,55.693,8,69.623
+Diluted earnings per share ( EPS ) rose to EUR 0.52 versus EUR 0.09 .,positive,positive,"{""sentiment"": ""positive""}",152.1716999995988,8.4281,173,64.924,8,74.114
+Finnish metal products company Componenta Oyj net profit went slightly down to 25.1 mln euro ( $ 40.2 mln ) for the first half of 2008 from 25.4 mln euro ( $ 40.7 mln ) for the same period of 2007 .,negative,negative,"{""sentiment"": ""negative""}",147.55460000014864,7.9562,217,61.18,8,72.943
+Net interest income increased by 4.5 % to EUR 31.4 mn from EUR 30.0 mn in 2004 .,positive,positive,"{""sentiment"": ""positive""}",137.99280000239378,8.3895,182,56.4,8,67.894
+Profit after taxes totaled EUR 12.1 mn .,neutral,neutral,"{""sentiment"": ""neutral""}",152.32560000004014,8.4414,161,61.463,8,77.759
+The company 's board of directors has proposed a dividend of EUR0 .12 per share for 2006 .,neutral,positive,"{""sentiment"": ""positive""}",137.8143000001728,7.3289,175,57.385,8,68.209
+"- Demand for fireplace products was lower than expected , especially in Germany .",negative,negative,"{""sentiment"": ""negative""}",134.21209999796702,6.9404,163,53.697,8,68.901
+"It also includes the installation of new equipment , training and start-up services , as well as service work of the shoe press delivered by Vaahto in 2001 .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",184.62539999745786,6.8523,185,56.362,13,116.102
+Operating profit improved to EUR 20.3 mn from EUR 11.4 mn .,positive,positive,"{""sentiment"": ""positive""}",188.91459999940707,8.9269,169,107.832,8,66.623999
+Talvivaara is listed on the London Stock Exchange Main Market and NASDAQ OMX Helsinki and is included in the FTSE 250 Index .,neutral,neutral,"{""sentiment"": ""neutral""}",138.7098999985028,8.3926,180,56.807,8,68.307
+"The facility will be used to refinance Citycon 's existing credit facility , the company said .",neutral,neutral,"{""sentiment"": ""neutral""}",148.63920000061626,8.3985,169,67.886,8,67.808
+"The 19,200-square metre technology center is located near University of Tampere in central Tampere .",neutral,neutral,"{""sentiment"": ""neutral""}",137.2646000017994,8.3578,173,55.901,8,67.94
+SRV lowered its net sales estimate for the whole of 2008 due to uncertainties in housing sales .,negative,negative,"{
+  ""sentiment"": ""negative""
+}",190.6764999985171,6.8353,172,57.985,13,121.139
+Nordea was the cheapest also for a couple in their 30s with debt .,neutral,neutral,"{""sentiment"": ""neutral""}",139.27049999983865,8.3447,167,56.252,8,69.946
+"At the end of March 2009 , the company 's loans amounted to EUR 10.113 mn .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",228.64929999923334,6.2505,177,104.792,13,112.526
+"In today s business , you have to pre-empt what consumers want , said Mohammed Zainalabedin , General Manager , Zain Bahrain .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",182.8179000003729,6.4272,179,56.519,13,114.595
+- Operating profit rose by 26.9 % to EUR 105.8 ( 83.4 ) million .,positive,positive,"{""sentiment"": ""positive""}",137.02829999965616,8.4079,177,56.321,8,67.42
+The beers differ slightly from mainstream beers .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",192.25440000082017,6.9176,157,64.086,13,116.493
+The order also includes start-up and commissioning services .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",185.46550000246498,6.6177,160,57.861,13,115.781
+"ADP News - Nov 13 , 2008 - Finnish printed circuit board PCB maker Aspocomp Group Oyj OMX : ACG1V said today that its net loss narrowed to EUR 2 million USD 2.5 m in the first nine months of 2008 from EUR 57",positive,negative,"{
+  ""sentiment"": ""negative""
+}",195.1632000018435,8.3468,216,60.421,13,121.278
+"The divested company is part of TietoEnator 's business area Government , Manufacturing & Retail .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",184.572099999059,7.357,170,57.121,13,115.588
+"On 25 August 2009 , Sampo 's stake in Nordea was 19.45 % .",neutral,neutral,"{""sentiment"": ""neutral""}",138.02919999943697,7.89,177,56.401,8,68.936
+1 February 2011 - Finnish textile and clothing company Marimekko Oyj HEL : MMO1V said today its preliminary operating profit grew to EUR8 .2 m in 2010 from EUR6 .3 m in 2009 .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",191.1551999983203,8.0557,206,61.689,13,115.817
+"Based in Helsinki , Finland , Ramirent has branches in 13 Nordic , central and Eastern European countries .",neutral,neutral,"{""sentiment"": ""neutral""}",157.0638000011968,7.9086,172,66.007,8,78.14
+A 2001 agreement expired earlier this month .,neutral,neutral,"{""sentiment"": ""neutral""}",136.3576000003377,9.8051,161,52.339,8,68.901
+The acquisition will considerably increase Kemira 's sales and market position in the Russian metal industry coatings market .,positive,positive,"{""sentiment"": ""positive""}",138.05250000223168,6.8857,170,55.68,8,69.931
+"The talks involved the Food and Ingredients Divisions , as well as group service functions , the company said .",neutral,neutral,"{""sentiment"": ""neutral""}",147.98420000079204,7.2515,170,59.667,8,75.841
+"Indigo and Somoncom serve 377,000 subscribers and had a market share of approximately 27 % as of May 2007 .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",237.19139999957406,8.4378,185,111.117,13,112.954
+"OUTOTEC OYJ PRESS RELEASE , FEBRUARY 19 , 2008 AT 11.00 AM Outotec has won two large minerals processing technology orders from Mirabela Mineracao do Brasil Ltda , Brazil and from Cumerio Med JSCo , Bulgaria .",positive,positive,"{""sentiment"": ""positive""}",149.39720000256784,8.4255,210,61.473,8,74.099
+The following information was released by Comptel : Tomorrow the Chairman of the Federal Communications Commission is scheduled to deliver the National Broadband Plan to Congress .,neutral,neutral,"{""sentiment"": ""neutral""}",153.99450000040815,8.997,179,64.125,8,74.455
+"The Point Village , designed by Scott Tallon Walker , will include a shopping center , office premises , a hotel and a cinema .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",183.26940000042669,6.3661,175,55.248,13,115.345
+"Tieto in Latvia is represented by IT services companies TietoEnator Alise and TietoEnator , which has operations in the industries of Financial Services Cards , Retail and Logistics and IT Outsourcing and Managed Services .",neutral,neutral,"{""sentiment"": ""neutral""}",139.93180000034044,7.3473,193,56.947,8,69.388
+Net sales have been eaten by the weak US dollar .,negative,negative,"{
+  ""sentiment"": ""negative""
+}",180.275899998378,7.1738,160,54.192,13,114.26
+Finnish technology company Raute Corporation ( OMX Helsinki : RUTAV ) issued on Tuesday ( 23 September ) a profit warning for the financial year 2008 .,negative,negative,"{
+  ""sentiment"": ""negative""
+}",185.43439999848488,7.8581,185,57.636,13,113.992
+`` These developments partly reflect the government 's higher activity in the field of dividend policy . '',neutral,neutral,"{""sentiment"": ""neutral""}",139.25640000161366,8.3284,168,56.679,8,69.112
+The fair value of CapMan Plc 's own investments on 30 September 2008 amounted to MEUR 59.8 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",188.7099000014132,7.8581,181,56.757,13,118.882
+This resulted in improved sales figures in Sweden .,positive,positive,"{""sentiment"": ""positive""}",144.76030000150786,5.7247,158,64.182,8,69.589
+Teleste has some 30 offices worldwide and is listed on the Nordic Exchange in Helsinki .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",189.1390999990108,6.9618,168,60.3,13,115.616
+"However , sales volumes in the food industry are expected to remain at relatively good levels in Finland and in Scandinavia , Atria said .",positive,positive,"{""sentiment"": ""positive""}",142.186800003401,8.0489,176,56.711,8,71.287
+"Jun. 25 , 2008 ( Boy Genius Report delivered by Newstex ) -- The Nokia ( NYSE : NOK ) N78 , huh ?",neutral,neutral,"{""sentiment"": ""neutral""}",158.86829999726615,8.4822,186,71.832,8,73.903
+Earnings per share EPS rose to EUR 0.11 from EUR 0.03 .,positive,positive,"{""sentiment"": ""positive""}",143.5005999992427,7.0152,170,57.442,8,73.978
+"Helsinki 19 May 2010 - Finnish company Lemminkainen Oyj ( HEL : LEM1S ) said today that it will construct an office building at Toolonlahti in downtown Helsinki , without disclosing financial details .",neutral,neutral,"{""sentiment"": ""neutral""}",157.62349999931757,8.3846,199,63.279,8,80.483
+The EUR17m contract includes both design and construction works .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",220.9115000005113,6.9401,162,94.633,13,114.252
+Diluted earnings per share ( EPS ) rose to EUR 0.29 from EUR 0.05 .,positive,positive,"{""sentiment"": ""positive""}",180.24850000074366,8.1437,173,99.895,8,66.709999
+Last year 's net sales rose to EUR 68.3 million from EUR 62.2 million .,positive,positive,"{""sentiment"": ""positive""}",140.98919999742066,8.2494,173,58.936,8,68.315
+"Lemminkainen Infra Oy 's subsidiary Lemminkainen Sverige AB will perform the construction work , which is expected to start in early 2011 and to be completed in the summer of 2013 .",neutral,neutral,"{""sentiment"": ""neutral""}",143.0268000003707,6.3286,196,56.655,8,74.757
+The volume of investments in the two phases of the project is estimated at USD 300mn ( EUR 215.03 mn ) .,neutral,neutral,"{""sentiment"": ""neutral""}",139.97490000110702,9.0618,181,57.233,8,68.779
+"The price of the 10,000 kroon par value bonds was 9663,51 kroons in the primary issue .",neutral,neutral,"{""sentiment"": ""neutral""}",143.5191999989911,6.9879,181,63.199,8,67.879
+"These new units will be built at Cargotec 's state of the art manufacturing facility in San Antonio , Texas , USA , which started operations in 2009 .",neutral,neutral,"{""sentiment"": ""neutral""}",151.59370000037597,8.5525,185,68.626,8,69.194
+28 October 2010 - Finnish wood products technology supplier Raute Oyj HEL : RUTAV said today it swung to a net profit of EUR3m for the first nine months of 2010 versus a net loss of EUR5 .2 m for the same period a year earlier .,positive,positive,"{""sentiment"": ""positive""}",150.48559999922873,8.455,214,58.636,8,77.449
+It is estimated that the consolidated turnover of Kausta Guder will reach Lt 53mn US$ 22.53 mn EUR 15.35 mn in 2007 .,neutral,neutral,"{""sentiment"": ""neutral""}",176.17530000279658,7.4329,192,95.32,8,68.175
+"The fish content of the nuggets is 85 % , and the fish comes from Canada and Finland .",neutral,neutral,"{""sentiment"": ""neutral""}",137.04090000101132,7.1797,171,56.338,8,68.665
+A filter is used to pre-process packets to determine if they need to be further processed by the processor of the network device .,neutral,neutral,"{""sentiment"": ""neutral""}",138.84710000274936,7.9889,174,56.754,8,68.778
+"With the new arrangement , customer responsibilities will become mainly regional .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",181.041699997877,7.9397,161,54.224,13,114.162
+He confirmed his view on July 6 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",180.13929999870015,6.2392,158,54.09,13,114.639
+Okmetic has used the furnaces for the contract manufacturing of solar crystals .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",191.02869999915129,7.8206,164,52.064,13,125.855
+Operating loss amounted to EUR 0.9 mn in the first half of 2006 compared to a profit of EUR 0.5 mn in the first half of 2005 .,negative,negative,"{""sentiment"": ""negative""}",137.6884000019345,8.4073,191,56.207,8,67.627
+"Both operating profit and net sales for the 12-month period increased , respectively from EUR21 .5 m and EUR196 .1 m , as compared to 2005 .",positive,positive,"{""sentiment"": ""positive""}",146.78819999971893,7.8128,190,66.045,8,67.474
+Increase in the number of shares is based on the option rights which were granted to the management of the company under the stock option plan 2006 .,neutral,neutral,"{""sentiment"": ""neutral""}",137.645100003283,7.4106,181,56.565,8,68.243
+Unit costs for flight operations fell by 6.4 percent .,positive,positive,"{""sentiment"": ""positive""}",146.08960000259685,7.8105,162,62.472,8,70.463
+"Honkarakenne also decided yesterday to sell 88,500 of its B series shares to key staff members for EUR2 .9 per share .",neutral,negative,"{""sentiment"": ""negative""}",149.07400000083726,6.832,182,68.95,8,67.943
+"Motorola Inc. of the United States came second with shipments of 217.4 million units for a 21.3 percent market share , followed by South Korea 's Samsung Electronics Co. with shipments of 118.0 million units for an 11.6 percent share .",neutral,neutral,"{""sentiment"": ""neutral""}",141.30570000270382,7.4437,211,60.659,8,67.6
+Electronic versions require 24-48 hours as each copy is customized to the client with digital controls and custom watermarks .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",186.2782000025618,8.4425,175,56.765,13,115.91
+"The Filter Tips cover the volume range from 0.1-1200 -Ál including new sizes for 10 , 20 , 100-120 , 200 , 300 , 1000 and 1200 -Ál volume capacities .",neutral,neutral,"{""sentiment"": ""neutral""}",151.12279999812017,7.4264,217,65.125,8,73.085
+Cash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 .,negative,negative,"{""sentiment"": ""negative""}",180.65739999656216,6.3748,192,96.246,8,72.525
+"Finnish telecoms software developer Tecnomen Oyj said on December 5 , 2006 it won a $ 3.3 mln ( 2.5 mln euro ) order to supply an expansion of the charging and messaging systems for the mobile and fixed networks of Brasil Telecom .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",191.00460000117891,8.4904,207,62.517,13,115.142
+"In the reporting period , net sales rose by 8 % year-on-year to EUR64 .3 m , due to the business acquisitions realized during the first half of 2008-09 , the effect of which was EUR10 .9 m in the review period .",positive,positive,"{""sentiment"": ""positive""}",154.63889999955427,8.3251,208,73.139,8,68.091
+"The contract covers the supply of temporary heating equipment for LKAB 's new pellet plant in Kiruna , in northern Sweden .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",193.08160000218777,6.2534,175,65.808,13,115.229
+Metso 's delivery will include a complete coated board line with related air systems and two winders .,neutral,neutral,"{""sentiment"": ""neutral""}",142.49279999785358,6.4201,170,62.618,8,67.719
+"Niina Nenonen , Marimekko 's current director for clothing , bags and accessories lines , will take up this role .",neutral,neutral,"{""sentiment"": ""neutral""}",140.04399999976158,8.4459,176,57.699,8,69.151
+Saunalahti is a part of the Elisa group .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",178.99000000033993,5.7586,161,54.401,13,113.571
+"The Company serves approximately 3,000 customers in over 100 countries .",neutral,neutral,"{""sentiment"": ""neutral""}",143.6917999999423,8.5041,168,60.493,8,69.387
+"HELSINKI ( AFX ) - Shares closed higher , led by Nokia after it announced plans to team up with Sanyo to manufacture 3G handsets , and by Nokian Tyres after its fourth-quarter earnings report beat analysts ' expectations , dealers said .",positive,positive,"{""sentiment"": ""positive""}",147.07430000271415,8.44,204,61.538,8,70.57
+"The equipment Ixonos acquires with this deal includes mechanical engineering hardware ; an RF and antenna measurement laboratory ; facilities for the measurement of audio , cameras and displays ; as well as devices and robot units for the testing of mobile devices .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",199.85100000121747,7.9251,196,57.091,13,128.913999
+"RAPALA TOURNAMENT FISHING : With all the major titles already out for the holidays , bargain-priced games such as Rapala aim for a smaller audience .",neutral,negative,"{""sentiment"": ""negative""}",333.75989999694866,8.5522,182,88.409,8,230.281
+"( ADP News ) - Feb 11 , 2009 - Finnish wood products technology supplier Raute Oyj ( HEL : RUTAV ) said today its net profit decreased to EUR 4.7 million ( USD 6.1 m ) for 2008 from EUR 6.6 million for 2007 .",negative,negative,"{""sentiment"": ""negative""}",246.87090000224998,7.3568,223,75.856,8,156.203
+The new chain has 700 discount stores and 250 supermarkets .,neutral,neutral,"{""sentiment"": ""neutral""}",249.492700000701,9.017,166,78.591,8,154.244
+Nordstjernan has used its option to buy another 22.4 % stake of Salcomp 's shares and votes .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",359.26309999922523,7.381,176,74.722,13,270.601
+"Aspocomp Group , headquartered in Helsinki , Finland , develops interconnection solutions for the electronics industry .",neutral,neutral,"{""sentiment"": ""neutral""}",233.61149999982445,8.9647,169,72.906,8,144.496
+The total capacity of the factory will be approximately 100 engines a year .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",371.00079999800073,7.8809,166,106.243,13,251.099
+"Arto Ryymin , born 1964 , will replace Juhani Kaisanlahti who has worked as acting EVP , Healthcare & Welfare since August 2007 .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",323.8426999996591,7.9197,189,68.128,13,242.351
+"ISMS does not disclose its financial results , the daily said .",neutral,neutral,"{""sentiment"": ""neutral""}",230.95069999908446,6.3171,162,66.294,8,152.135
+"Purchase it for the 12MP snapper , if nothing else .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",319.95029999961844,6.4322,164,68.869,13,238.409
+"In January , traffic , measured in revenue passenger kilometres RPK , went up by 3.2 % and capacity , measured in available seat kilometres ASK , rose by 12.2 % .",positive,positive,"{""sentiment"": ""positive""}",217.6325000000361,5.7733,190,62.33,8,141.861
+"The contract value amounts to about EUR11m , the company added .",neutral,neutral,"{""sentiment"": ""neutral""}",228.98150000037276,8.5704,164,66.968,8,148.378
+"According to Honka Japan 's Managing Director Marko Saarelainen , Honkarakenne exports about 200 ready made log houses to Japan a year .",neutral,neutral,"{""sentiment"": ""neutral""}",220.1195000016014,8.9986,183,63.193,8,142.234
+"In the building and home improvement trade , net sales totalled EUR 1,173 mn , down from EUR 1,566 mn a year earlier .",negative,negative,"{""sentiment"": ""negative""}",275.6086999979743,8.9213,184,112.802,8,148.147
+"Finnish flexible packaging manufacturer Suominen Corporation reports net sales of EUR 54.5 mn in the first quarter of 2008 , compared with EUR 54.3 mn a year earlier .",positive,neutral,"{""sentiment"": ""neutral""}",232.31120000127703,7.3872,192,75.176,8,143.449
+"The fourth quarter saw Rapala swing back to a pretax profit of 1.5 mln eur from a year earlier loss of 1.2 mln on the back of a 30 pct uplift in sales to 44.8 mln eur , and a stronger performance in North America .",positive,positive,"{""sentiment"": ""positive""}",223.738400000002,7.9859,209,67.935,8,142.232
+"Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",negative,negative,"{""sentiment"": ""negative""}",224.49069999856874,7.8786,189,64.65,8,146.906
+"The major breweries increased their domestic beer sales by 4.5 per cent last year , to 256.88 million litres from 245.92 million litres in 2004 .",positive,positive,"{""sentiment"": ""positive""}",226.37749999921652,7.4506,194,63.385,8,150.279
+The solid fuel is heated before sludge is mixed therein . '',neutral,neutral,"{""sentiment"": ""neutral""}",211.4038999970944,5.7719,162,59.137,8,141.136
+"Through the Nordic Exchange , OMX offers access to approximately 80 percent of the Nordic and Baltic securities market .",neutral,neutral,"{""sentiment"": ""neutral""}",218.8397999998415,9.3647,171,62.848,8,141.235
+"The total scope of the project is about 38,000 square metres and it is valued at a total of around EUR75m .",neutral,neutral,"{""sentiment"": ""neutral""}",297.37280000335886,8.4026,180,141.705,8,141.15
+"MegaFon 's subscriber base increased 16.1 % in 2009 to 50.5 million users as of December 31 , while its market share by the number of customers amounted to 24 % as of late 2009 , up from 23 % as of late 2008 , according to TeliaSonera estimates .",positive,positive,"{""sentiment"": ""positive""}",240.18400000204565,6.3417,231,83.568,8,144.621
+"`` UPM 's deliveries increased during the third quarter by 4 percent , and the efficiency of operations improved , '' Chief Executive Jussi Pesonen said .",positive,positive,"{""sentiment"": ""positive""}",222.33929999856628,8.4468,181,61.766,8,146.853
+Operating profit improved by 44.0 % to ER 4.7 mn from EUR 3.3 mn in 2004 .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",349.2200000000594,7.4471,180,97.695,13,238.833
+The company 's board of directors would propose a dividend of EUR1 .00 per share for 2005 .,neutral,positive,"{""sentiment"": ""positive""}",217.99680000185617,7.8541,175,63.633,8,140.864
+"In addition , the Kazakh delegation will visit Finland 's SITRA investment fund , Honkarakenne Ltd and Nokia headquarters to study TeliaSonera Ltd JSC 's activities .",neutral,neutral,"{""sentiment"": ""neutral""}",237.28010000195354,6.3016,187,77.31,8,148.652
+Tiimari operates 194 stores in six countries -- including its core Finnish market -- and generated a turnover of 76.5 mln eur in 2005 .,neutral,neutral,"{""sentiment"": ""neutral""}",261.63630000155536,7.9303,187,102.307,8,146.0
+"The business is organised , as of February 1 , 2011 , in a way that production of design services is combined into one entity , Etteplan Operations .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",313.83439999990514,6.8404,185,63.847,13,238.245
+"Global sports equipment maker Amer Sports Corp. , whose brands include Atomic , Salomon and Wilson , saw a 64 percent increase in third-quarter net profit to EURO 47.4 million $ 65 million on strong sales and cost cuts .",positive,positive,"{""sentiment"": ""positive""}",220.80260000075214,8.4911,200,65.745,8,141.059
+"Net income from life insurance doubled to EUR 6.8 mn from EUR 3.2 mn , and net income from non-life insurance rose to EUR 5.2 mn from EUR 1.5 mn in the corresponding period in 2009 .",positive,positive,"{""sentiment"": ""positive""}",217.82200000234297,7.0323,203,66.131,8,139.584
+"YIT CORPORATION SEPT. 24 , 2007 at 13:30 CORPORATE RELEASE STOCK EXCHANGE RELEASE YIT 'S CAPITAL MARKETS DAY IN LONDON , SEPT. 26 , 2007 On Wednesday , September 26 , 2007 , YIT will hold a Capital Markets Day for investors and analysts in London .",neutral,neutral,"{""sentiment"": ""neutral""}",224.44420000101672,8.3999,231,69.434,8,141.216
+"Finnish pulp and paper machinery maker Vaahto Group Oyj swung to a 1.1 mln euro $ 1.4 mln net profit in the fiscal 2005-06 , ended August 31 , 2006 , from a 249,000 euro $ 319,000 net loss in the fiscal 2004-05 .",positive,positive,"{""sentiment"": ""positive""}",221.1578999995254,6.3095,236,69.523,8,139.95
+"CapMan Plc Press Release 31 March 2008 Jukka Ruuska , President of the OMX Nordic Exchanges and the Stockholm Stock Exchange , will transfer to CapMan effective no later than September 2008 .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",324.4440999988001,6.3205,199,65.53,13,246.909
+The Company turnover amounted to MEUR 27.9 in 2007 .,neutral,neutral,"{""sentiment"": ""neutral""}",217.96449999965262,8.8739,168,62.385,8,140.849
+Profit for the period increased from EUR 2.9 mn to EUR 10.5 mn .,positive,positive,"{""sentiment"": ""positive""}",215.56989999953657,6.3042,170,64.096999,8,140.254
+"In addition to its stake in MegaFon , Telecominvest currently owns 100 % of shares in Web Plus and St. Petersburg Payphones , 51 % in telecom equipment producer Peter-Servis and a number of other minor assets .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",314.90470000062487,6.3116,199,66.325,13,237.222
+"The move will be carried out by transferring HKScan 's production-related property , plant , equipment , as well as its holdings in subsidiaries and associate companies in the country to HKScan Finland .",neutral,neutral,"{""sentiment"": ""neutral""}",222.34780000144383,6.3141,187,63.26,8,147.218
+"F-Secure Internet Security 2010 is a security service for surfing the web , online banking and shopping , e-mail , and other online activities .",neutral,neutral,"{""sentiment"": ""neutral""}",217.5247000013769,7.9461,181,63.355,8,140.806
+The deal was worth about EUR 1.2 mn .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",350.4337999984273,8.4609,161,98.113,13,238.74
+Operating profit excluding restructuring costs grew to EUR 44.5 million from EUR 31.7 million while operating profit including restructuring costs showed even larger growth to EUR 38.5 million from EUR 7.4 million .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",316.3225999996939,6.3151,197,65.693,13,238.933
+The company 's share is listed in the Mid Cap segment of the NASDAQ OMX Helsinki .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",311.8692000025476,6.4255,168,61.9,13,239.044
+"Department store sales improved by 14 % to EUR 1,070.6 mn .",positive,positive,"{""sentiment"": ""positive""}",215.49379999851226,6.4186,170,62.213,8,141.357
+Diluted EPS rose to EUR3 .68 from EUR0 .50 .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",356.1270999998669,8.5079,166,105.447,13,236.584
+"India 's trade with Russia currently stands at four billion dollars , growing 9.6 per cent in fiscal 2007 .",positive,neutral,"{
+  ""sentiment"": ""neutral""
+}",315.10290000005625,8.4968,177,63.115,13,238.064
+"The company will disclose further details , including the anticipated transaction timetable and the name of the new investor , within one week .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",325.0027999965823,6.296,173,64.191,13,249.417
+The new factory working model and reorganisations would decrease Nokian Tyres ' costs in the factory by EUR 30 million ( USD 38.7 m ) .,positive,positive,"{""sentiment"": ""positive""}",215.8506000014313,7.4259,185,63.678,8,140.079
+Cash flow from business operations totalled EUR 0.4 mn compared to a negative EUR 15.5 mn in the first half of 2008 .,positive,negative,"{""sentiment"": ""negative""}",221.893199999613,7.9522,184,65.059,8,143.258
+"Finnish Scanfil , a contract manufacturer and systems supplier for communication and industrial electronics reports net sales of EUR 108.7 mn in the first half of 2008 , down from EUR 111.1 mn a year earlier .",negative,negative,"{""sentiment"": ""negative""}",269.2358999993303,6.3213,201,115.944,8,141.65
+"Ahlstrom Corporation STOCK EXCHANGE ANNOUNCEMENT 23.4.2007 Ahlstrom Corporation will publish its first quarter financial results 2007 on Friday , April 27 , 2007 approximately at 8.30 a.m. Finnish time .",neutral,neutral,"{""sentiment"": ""neutral""}",222.79210000124294,8.3108,211,68.122,8,141.112
+The sale price was not disclosed .,neutral,neutral,"{""sentiment"": ""neutral""}",224.32790000311797,6.3962,156,72.523,8,140.445
+"Marathon now has a 4.6 percent stake in PLX , it said , according to Bloomberg .",neutral,neutral,"{""sentiment"": ""neutral""}",219.67989999757265,6.7625,170,62.825,8,144.598
+"According to Finnair Technical Services , the measure is above all due to the employment situation .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",324.8380000004545,9.6492,167,72.634,13,237.3
+Consolidated pretax profit decreased by 69.2 % to EUR 41.0 mn from EUR 133.1 mn in 2007 .,negative,negative,"{""sentiment"": ""negative""}",274.97959999891464,6.307,186,122.745,8,140.249
+"`` Each year , personal entertainment plays a more significant role in determining whether a fitness facility 's workout experience is pleasurable or a chore , '' said Brian Wilson , director of marketing for Precor 's Entertainment & Services Division .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",320.5368000017188,9.4228,195,65.260999,13,239.344
+"Fortum needs a clear signal of commitment from the Government that the permit is available before the company will start the next round , Kuula says .",neutral,negative,"{""sentiment"": ""negative""}",221.5488000001642,9.105,178,63.405,8,144.082
+"Shareholder 's full name and ID code : - Petri Ailus , born 15.9.1966 For further information , please contact Isto Hantila , CEO , tel. +358 9 591 8342 .",neutral,neutral,"{""sentiment"": ""neutral""}",219.2914999977802,6.312,207,66.028,8,141.14
+"The brokerage said 2006 has seen a ` true turning point ' in European steel base prices , with better pricing seen carrying through the second quarter of 2006 .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",324.392300000909,7.8141,187,65.007,13,246.147
+He is a Chartered Accountant in British Columbia and Alberta as well as a Certified Public Accountant in Washington State .,neutral,neutral,"{""sentiment"": ""neutral""}",222.54769999926793,8.3394,173,63.664,8,145.469
+"industry in Asia +ó Pakistan , Malaysia , Taiwan and Philippines Today , Global Research & Data Services is going to publish several market analyses about the cement markets in Asia .",neutral,neutral,"{""sentiment"": ""neutral""}",220.9325000003446,8.8703,182,63.951,8,142.685
+"The approximately 20,000 dwt vessel has been ordered from India .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",314.18610000037006,8.9148,167,62.045,13,238.061
+Number of offers received for this contract is two .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",312.8261999991082,7.0351,159,61.011,13,239.816
+"As part of the transaction , the +ä+ñnekoski paper mill remained in M-real 's ownership and continued Galerie Art production for Sappi under a long-term contract .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",314.62310000279103,6.3977,187,63.958,13,239.061
+Decisions are to be made as quickly as possible .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",310.10669999886886,5.7965,160,60.266,13,238.504
+"Group EBIT for the first half was EUR13 .6 m US$ 17.8 m , falling short of the EUR22 .5 m it posted for the same period of 2009 .",negative,negative,"{""sentiment"": ""negative""}",217.8734999979497,8.5335,195,63.217,8,141.302
+Affecto has participated in the program for the development of the Norwegian pension system since 2007 .,neutral,neutral,"{""sentiment"": ""neutral""}",216.12109999841778,7.9689,172,62.393,8,140.324
+"In the third quarter of fiscal 2008 Efore swung to a net loss of EUR 400,000 versus a net profit of EUR 200,000 for the corresponding period of fiscal 2007 .",negative,negative,"{""sentiment"": ""negative""}",223.84000000238302,6.4053,203,71.421,8,140.923
+"Cramo , headquartered in Vantaa , Finland , rents construction machinery and equipment , as well as rents and sells modular space .",neutral,neutral,"{""sentiment"": ""neutral""}",221.8990000001213,6.3085,176,63.465,8,146.703
+"The change in holdings in accordance with Chapter 2 , Section 9 of the Finnish Securities Markets Act is described below .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",330.0170000002254,6.8462,173,72.034,13,245.437
+"For the first nine months of 2010 , the company 's net profit rose to EUR41m from EUR30m for the corresponding period of 2009 .",positive,positive,"{""sentiment"": ""positive""}",218.515299999126,8.5139,189,63.885,8,141.238
+"Presentation materials will be posted on the company 's website : www.seahawkdrilling.com in the `` Investor Relations '' section , on the `` Webcast & Presentations '' tab .",neutral,neutral,"{""sentiment"": ""neutral""}",231.95870000199648,5.8745,187,72.031,8,148.455
+The net sales of the Power Plants business were EUR 710.3 million in 2005 .,neutral,neutral,"{""sentiment"": ""neutral""}",252.08119999660994,8.5345,173,97.99,8,140.348
+"The business has sales of about ( Euro ) 35 million ( $ 44million ) , and has been responsible for sales and marketing of Lanxess 's paper chemicals business , which Kemira bought for ( Euro ) 88 million early this year ( CW , Jan. 11 , p. 22 ) .",neutral,neutral,"{""sentiment"": ""neutral""}",221.5280000018538,7.4252,219,67.246,8,141.78
+"The mill will have capacity to produce 500,000 tonnes of pulp per year .",neutral,positive,"{""sentiment"": ""positive""}",217.94280000176514,8.8572,170,64.104,8,139.832
+BasWare Order Matching automatically matches purchase invoices with approved purchase orders .,neutral,neutral,"{""sentiment"": ""neutral""}",214.87590000106138,7.8845,162,61.028,8,140.756
+Work on the assignment has already started and is due for completion in spring 2011 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",313.2036999995762,6.3726,169,62.312,13,239.362
+Kirsi Rantanen was previously development director for HK Ruokatalo 's poultry business .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",316.18279999747756,6.2962,169,61.556,13,243.704
+"Local government commissioner of +àm+Ñl , Kurt Svensson , says he will contact the management of Finnish company Componenta to find out if there are any alternatives to the company 's decision to close down its plant in +àm+Ñl .",neutral,neutral,"{""sentiment"": ""neutral""}",233.91930000070715,6.3015,200,75.863,8,146.175
+The company reported net sales of 302 mln euro $ 441.6 mln and an operating margin of 16 pct in 2006 .,neutral,neutral,"{""sentiment"": ""neutral""}",215.59150000030058,6.9517,185,62.23,8,141.504
+"The company had net sales of EUR 10.8 million in 2008 , and today has approximately 120 employees in Finland , Estonia and Poland .",neutral,neutral,"{""sentiment"": ""neutral""}",263.7687999995251,7.9869,185,110.761,8,139.517
+Any investment or investment activity to which this communication relates is only available to relevant persons and will be engaged in only with relevant persons .,neutral,neutral,"{""sentiment"": ""neutral""}",224.41049999906681,8.5085,175,69.929,8,140.924
+R&D Loan ) .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",311.0015999991447,6.8355,154,60.238,13,239.505
+"After non-recurring items of EUR 177mn , profit amounted to EUR 20mn .",neutral,negative,"{""sentiment"": ""negative""}",214.34510000108276,5.7996,171,61.975,8,141.081
+The purchase price was not disclosed .,neutral,neutral,"{""sentiment"": ""neutral""}",212.1885000015027,6.4246,156,60.065,8,140.867
+"Finnish airline Finnair has won a deal with the UK public sector to be the official airline for flights from London Heathrow to Osaka in Japan , as well as flights between Manchester in the UK and Helsinki in Finland .",positive,positive,"{""sentiment"": ""positive""}",216.37879999980214,6.4442,192,63.961,8,140.769
+"In October , UPM reported a third-quarter net loss of euro86 million $ 110 million compared with a net profit of euro120 million in 2007 .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",361.6029000004346,6.8886,189,112.17,13,237.397
+"Finnish Exel Composites , a technology company that designs , manufactures , and markets composite profiles and tubes for various industrial applications , reports its net sales decreased by 0.6 % in the second quarter of 2010 to EUR 19.2 mn from EUR 19.3 mn in the corresponding period in 2009 .",negative,negative,"{""sentiment"": ""negative""}",220.80810000261408,6.4109,222,66.533,8,142.506
+"In Q1 of 2009 , the company 's operating loss totalled EUR 0.3 mn , compared to a profit of EUR 3.6 mn in Q1 of 2008 .",negative,negative,"{""sentiment"": ""negative""}",220.15640000245185,9.1937,195,64.058,8,141.174
+The expansion is to be finalized in the autumn of 2009 .,neutral,neutral,"{""sentiment"": ""neutral""}",218.12219999992521,7.8282,165,62.951,8,142.017
+GyPSii service supports ten different languages including Korean and Russian .,neutral,neutral,"{""sentiment"": ""neutral""}",213.595000001078,6.4836,162,60.602,8,141.577
+"This could be any of us at any time , '' she said .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",310.908899999049,6.2958,163,60.783,13,238.651
+"Under the agreement , Larox will transfer 10 employees within engineering and documentation related to delivery projects and product maintenance in Finland to Etteplan as of January 1 , 2007 .",neutral,neutral,"{""sentiment"": ""neutral""}",225.38889999850653,6.9088,190,65.665,8,147.484
+- Cash flow from operating activities before investments was EUR 0.8 -1.2 million .,neutral,negative,"{""sentiment"": ""negative""}",216.7224000004353,6.9587,169,63.198,8,141.22
+"Both operating profit and net sales for the six-month period increased , respectively from EUR7 .5 m and EUR655 .5 m , as compared to the corresponding period in 2005 .",positive,positive,"{""sentiment"": ""positive""}",217.8405999984534,6.9487,191,63.058,8,140.703
+The sales price was not disclosed .,neutral,neutral,"{""sentiment"": ""neutral""}",221.81149999960326,7.4804,156,65.635999,8,143.371
+Ruukki Group calculates that it has lost EUR 4mn in the failed project .,negative,negative,"{""sentiment"": ""negative""}",225.67870000057155,9.0523,167,66.572,8,144.661
+Closing of such transaction took place today .,neutral,neutral,"{""sentiment"": ""neutral""}",220.93860000313725,9.0083,157,62.224,8,143.806
+The plan is estimated to generate some EUR 5 million ( USD 6.5 m ) in cost savings on an annual basis .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",374.18519999846467,9.6455,176,117.221,13,241.814
+The financial details of the transaction were not disclosed .,neutral,neutral,"{""sentiment"": ""neutral""}",231.70659999959753,8.5926,159,62.367,8,155.058
+"Operating profit , excluding non-recurring items , totaled EUR 0.2 mn , down from EUR 0.8 mn in the corresponding period in 2006 .",negative,negative,"{""sentiment"": ""negative""}",272.5148999998055,8.0266,185,116.66,8,142.738
+The bond has a value of EUR150m and a maturity of 4 years .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",366.49540000144043,8.5603,168,111.865,13,240.591
+"The acquisition was financed with $ 2.56 billion of debt arranged by Goldman , Sachs & Co. .",neutral,neutral,"{""sentiment"": ""neutral""}",222.0022000001336,8.3488,172,65.376,8,143.24
+"Ruukki 's delivery includes steel structures , including installation , for Krakeroy bascule bridge and steel piles for the bridge foundations .",neutral,neutral,"{""sentiment"": ""neutral""}",223.34659999978612,9.6043,177,65.355,8,142.943
+The value of the orders is about EUR 70mn .,neutral,neutral,"{""sentiment"": ""neutral""}",275.8907999996154,9.0652,162,118.957,8,142.362
+"Satama 's net profit for the third quarter of 2007 rose to 275,000 euro ( $ 395,000 ) from 270,000 euro ( $ 388,000 ) for the same period of 2006 .",positive,positive,"{""sentiment"": ""positive""}",228.86099999959697,9.0864,219,71.425,8,142.688
+"At the end of March 2007 , the group 's order book was at EUR 39.6 mn , up 42 % from the corresponding period in 2006 .",positive,positive,"{""sentiment"": ""positive""}",222.25569999864092,9.0905,192,65.477999,8,142.226
+"3 February 2011 - Finnish broadband data communication systems provider Teleste Oyj HEL : TLT1V said yesterday its net profit rocketed to EUR4 .8 m in 2010 from EUR416 ,000 in 2009 and it lifted its dividend proposal .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",330.49559999926714,7.5631,215,70.61,13,246.622
+"Having a China based operation will not only enable us to fully leverage our resources and expertise in wireless solutions , but also strengthen our capability to offer industry-leading products for our customers in China . ''",positive,positive,"{""sentiment"": ""positive""}",221.7473999990034,6.8114,187,66.519999,8,142.37
+Marathon estimates the value of its remaining stake in Protalix at $ 27 million .,neutral,neutral,"{""sentiment"": ""neutral""}",222.8276999994705,8.5621,168,66.549,8,142.298
+"Both operating profit and net sales for the six-month period increased , respectively from EUR0 .4 m and EUR3 .2 m , as compared to the corresponding period in 2005 .",positive,positive,"{""sentiment"": ""positive""}",226.53229999923497,8.0308,189,71.182,8,142.726
+Operating profit fell to EUR 15.1 mn from EUR 24.6 mn in 2006 .,negative,negative,"{""sentiment"": ""negative""}",277.1517999972275,9.0791,175,115.241,8,147.574
+"ADPnews - Aug 3 , 2009 - Finnish media group Ilkka-Yhtyma Oyj HEL : ILK2S said today its net profit fell 45 % on the year to EUR 5.9 million USD 8.4 m in the first half of 2009 .",negative,negative,"{""sentiment"": ""negative""}",236.85670000122627,8.888,218,75.471,8,146.77
+"Last year , 8.3 million passengers flew the airline , down 4 percent from 2007 .",negative,negative,"{""sentiment"": ""negative""}",219.64110000044457,8.5539,173,64.379,8,141.734
+"Finnish pharmaceuticals company Orion reports profit before taxes of EUR 70.0 mn in the third quarter of 2010 , up from EUR 54.9 mn in the corresponding period in 2009 .",positive,positive,"{""sentiment"": ""positive""}",232.52920000231825,7.9729,197,78.427,8,140.794
+The final outcome of the rights offering is to be reported around 23 October 2009 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",317.44509999771253,8.5403,171,65.423,13,238.257
+The EUR 0.7 million non-recurring expenses have been recorded for the third quarter .,neutral,neutral,"{""sentiment"": ""neutral""}",233.08489999908488,8.5919,168,72.412,8,146.639
+"In a separate announcement to the Helsinki stock exchange , Atria revealed that the company 's third quarter profits declined from EUR13 .9 m in the third quarter of last year to EUR12 .7 m in this year 's Q3 .",negative,negative,"{""sentiment"": ""negative""}",269.45189999969443,6.9827,200,110.183,8,147.129
+Net sales fell by 33 % from the third quarter of 2008 to EUR 130.5 mn .,negative,negative,"{""sentiment"": ""negative""}",261.09749999886844,6.3613,177,109.073,8,140.288
+"The interim report for the first quarter is published on May 8 , 2009 .",neutral,neutral,"{""sentiment"": ""neutral""}",217.31549999822164,6.3736,169,64.305,8,141.188
+"L&T is operative in Finland , Sweden , Latvia , Russia and Norway .",neutral,neutral,"{""sentiment"": ""neutral""}",218.5576999982004,9.022,164,61.688,8,142.067
+"Net sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 .",positive,positive,"{""sentiment"": ""positive""}",267.25939999960246,8.9427,180,106.615,8,146.032
+"Profit for the period totalled EUR 0.8 mn , down from EUR 1.1 mn in the corresponding period in 2008 .",negative,negative,"{""sentiment"": ""negative""}",264.218999996956,6.3232,181,111.88,8,140.093
+"Pretax profit totalled EUR 2.0 mn , compared to a loss of EUR 159.2 mn in the fourth quarter of 2008 .",positive,negative,"{""sentiment"": ""negative""}",215.01350000107777,6.323,185,62.443,8,140.675
+"Operating profit totalled EUR 9.0 mn , down from EUR 9.7 mn in the first half of 2008 .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",359.753600001568,8.4075,179,108.307,13,237.59
+Solteq Plc ANNOUNCEMENT 16.12.2010 SHARE REPURCHASE 16.12.2010 In the Helsinki Stock Exchange Solteq Plc now holds a total of 486.969 shares including the shares repurchased on 16.12.2010 .,neutral,positive,"{""sentiment"": ""positive""}",223.6878000003344,6.9816,225,68.231,8,140.339
+"In accordance with the terms and conditions of Alma Media 's 2006 option program , the share subscription price for the 2006A option rights was EUR 4.88 per share and the book countervalue EUR 0.60 per share .",neutral,neutral,"{""sentiment"": ""neutral""}",266.8554999982007,6.9752,207,109.331,8,145.297
+The passenger tunnel is expected to be put into operation in 2009 .,neutral,neutral,"{""sentiment"": ""neutral""}",217.82929999972112,7.3411,166,60.514,8,145.059
+SKF 6 April 2010 - Alandsbanken has given a `` buy '' recommendation on Swedish industrial company SKF AB ( STO : SKF B ) with a share price target of SEK150 .,positive,positive,"{""sentiment"": ""positive""}",222.47649999917485,8.5438,192,66.774,8,142.005
+The deliveries are scheduled for the summer and autumn of 2008 .,neutral,neutral,"{""sentiment"": ""neutral""}",217.49129999807337,8.4166,165,62.23,8,141.834
+"Favourable currency rates also contributed to higher net sales , '' CEO Kari Kauniskangas said .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",320.7384999986971,8.3736,172,62.035,13,245.08
+Grounds for the notification : Tiimari Plc 12/30/2010 issued Capital Convertible Loan allocation decision by the Board on 01/31/2011 .,neutral,neutral,"{""sentiment"": ""neutral""}",215.41900000011083,6.4167,194,62.526,8,141.386
+Major Order in India Comptel Corporation has received a significant long-term order for mediation and provisioning solutions being used by a leading operator in India .,positive,positive,"{""sentiment"": ""positive""}",228.93570000087493,19.0673,178,63.985,8,141.077
+"Acando AB ( ACANB SS ) fell 8.9 percent to 13.35 kronor , the lowest close since Dec. 11 .",negative,negative,"{""sentiment"": ""negative""}",224.86879999996745,8.5023,184,70.993,8,140.633
+The EPS improved to EUR0 .38 from EUR0 .27 .,positive,positive,"{""sentiment"": ""positive""}",255.04650000220863,6.3201,165,103.482,8,140.112
+Cargotec Germany GmbH has been awarded a contract by Stadtverwaltung Mainz for chassis bodies under Open procedure .,positive,positive,"{""sentiment"": ""positive""}",214.39749999990454,6.4596,170,61.429,8,141.399
+The operating margin of Aker Yards Cruise & Ferries division went down from 8.3 % to 6.4 % in the first quarter of 2007 .,negative,negative,"{""sentiment"": ""negative""}",261.61599999977625,7.4854,187,108.179,8,140.66
+The energy shot is packed in a 100-millilitre bag with a screw cap .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",310.0536000019929,6.2352,170,61.369,13,237.572
+"In 2008 , AVC Systemhaus had net sales of EUR 10 million USD 7.1 m .",neutral,neutral,"{""sentiment"": ""neutral""}",215.83119999922928,6.3303,175,63.674,8,140.426
+"Byline : Tim Moran Cellular phone giant Nokia Corp. is offering $ 8.1 billion for digital map supplier NAVTEQ Corp. , of Chicago .",neutral,positive,"{""sentiment"": ""positive""}",217.93999999863445,6.8987,181,63.748,8,141.688
+He joined Rautakirja in 1997 to lead one of its four business areas and took up the position of President and CEO in 2001 .,neutral,neutral,"{""sentiment"": ""neutral""}",217.7843000026769,6.8527,186,64.247,8,141.686
+"In the second quarter of 2010 , the group 's pretax loss narrowed to EUR 400,000 from EUR 600,000 .",positive,neutral,"{""sentiment"": ""neutral""}",228.50990000006277,7.3453,189,65.336,8,150.441
+The value of the order is around EUR 100 million .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",345.79089999897406,8.3298,163,94.271,13,238.324
+"The company also appointed Leif Rosen head of the Special Plate unit which includes the quarto plate units in Degerfors , Sweden , and New Castle , USA , the unit in Willich , Germany , as well as Pressplate and Prefab in Avesta and Plate Service Centre Nordic in Degerfors .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",353.9217999968969,7.3667,211,100.583,13,240.648
+This corresponds to 6.81 percent of Okmetic 's share capital and voting rights .,neutral,neutral,"{""sentiment"": ""neutral""}",260.6612999989011,5.8006,169,106.697,8,142.948
+The agreement is valid for four years .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",376.3641999976244,6.4438,157,119.423,13,245.187
+"schwalm ( at ) outotec.com Eila Paatela , Vice President - Corporate Communications tel. +358 20 529 2004 , mobile +358 400 817198 e-mail eila .",neutral,neutral,"{""sentiment"": ""neutral""}",217.47160000086296,5.7843,208,65.65,8,140.619
+"2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m .",negative,negative,"{""sentiment"": ""negative""}",234.5110999995086,7.4404,228,69.784,8,151.73
+M. and a Master of Business Administration MBA .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",310.03380000038305,6.8987,159,59.665,13,238.365
+"In 2007 , Etteplan had turnover of EUR125 .2 m.",neutral,neutral,"{""sentiment"": ""neutral""}",214.9550000031013,6.8459,170,62.367,8,140.636
+The webcast may be followed online on the company website at www.ruukki.com/investors .,neutral,neutral,"{""sentiment"": ""neutral""}",217.62149999995017,8.342,170,61.885,8,142.638
+"Systeemitiimi 's sales and project resources will also be strengthened , director Paul Skogberg said .",positive,positive,"{""sentiment"": ""positive""}",224.07890000249608,8.2411,171,62.974,8,147.728
+"The floor area of the Yliopistonrinne project will be 7,900 sq m and the building 's gross area will total 12,800 sq m. A total 25.1 % of the facilities have been let .",neutral,neutral,"{""sentiment"": ""neutral""}",228.64310000295518,6.323,205,75.114,8,141.634
+Revenue grew 12 percent to (  x20ac ) 3.6 billion ( US$ 4.5 billion ) .,positive,positive,"{""sentiment"": ""positive""}",223.33929999877,7.4239,178,70.332,8,140.56
+"He joins Technopolis from KONE where he has held various positions within the Group , most recently as Director of Service Business and Business Development for KONE s Middle Eastern operations .",neutral,neutral,"{""sentiment"": ""neutral""}",214.67589999883785,6.8042,185,61.346,8,141.324
+"The natural source of isoprene is the tree species Hevea brasiliensis , also known as the rubber tree .",neutral,neutral,"{""sentiment"": ""neutral""}",216.91700000155834,6.3419,174,62.931,8,141.897
+Mursula said they tried to gather macro-economic perspective to see how Malaysia was doing .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",330.0688999988779,6.8377,167,73.748,13,244.908
+The proposal that the Board of Directors will make at the Annual General Meeting is attached as a whole to this release .,neutral,neutral,"{""sentiment"": ""neutral""}",230.09059999822057,6.2925,172,69.8,8,149.1
+"In the third quarter of 2010 , net sales increased by 5.2 % to EUR 205.5 mn , and operating profit by 34.9 % to EUR 23.5 mn .",positive,positive,"{""sentiment"": ""positive""}",217.86310000243247,6.3321,198,65.961,8,140.783
+"HUHTAMAKI OYJ STOCK EXCHANGE RELEASE , 16.9.2008 AT 13.32 Huhtamaki 's Capital Markets Day for institutional investors and analysts is held in Espoo , September 16 , 2008 starting at 13.30 pm Finnish time .",neutral,neutral,"{""sentiment"": ""neutral""}",228.76589999941643,6.8784,221,66.807,8,149.885
+Symphony Services provides development services for Aldata GOLD .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",314.8010000004433,6.4765,159,59.232,13,244.409
+Finnish office supplies and computer accessories dealer Beltton-Group Plc said its net profit rose to 1.3 mln euro ( $ 1.7 mln ) in 2006 from 1.13 mln euro ( $ 1.5 mln ) in 2005 .,positive,positive,"{""sentiment"": ""positive""}",217.09220000047935,6.3453,211,66.703999,8,139.139
+"However , the brokers ' ratings on the stock differ .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",310.60900000011316,6.3524,160,60.583,13,238.512
+"ADP News - Apr 22 , 2009 - Finnish business information systems developer Solteq Oyj HEL : STQ1V said today its net loss widened to EUR 189,000 USD 245,000 for the first quarter of 2009 from EUR 10,000 for the same peri",negative,negative,"{""sentiment"": ""negative""}",222.4592999991728,6.8817,228,68.701,8,141.419
+"The financial impact is estimated to be some 1.5 MEUR annual improvement in the division 's result , starting from fiscal year 2007 .",positive,positive,"{""sentiment"": ""positive""}",217.054000000644,8.4582,182,62.418,8,141.128
+Amanda said that it had already made a USD5 .0 m investment commitment in Russia Partners II fund in July 2005 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",311.94959999993443,6.4536,177,62.007,13,238.144
+"In August-October 2010 , the company 's result before taxes totalled EUR 9.6 mn , up from EUR 0.5 mn in the corresponding period in 2009 .",positive,positive,"{""sentiment"": ""positive""}",215.71929999845452,6.9211,194,63.199,8,140.851
+Revenue grew 1 percent to euro742 .2 million US$ 964 million from euro735 million .,positive,positive,"{""sentiment"": ""positive""}",226.68310000153724,6.9534,176,73.415,8,141.405
+The value of the order is EUR 4mn .,neutral,neutral,"{""sentiment"": ""neutral""}",252.21749999764143,7.3777,160,98.892,8,140.919
+"Consolidated net sales increased 16 % to reach EUR74 .8 m , while operating profit amounted to EUR0 .9 m compared to a loss of EUR0 .7 m in the prior year period .",positive,positive,"{""sentiment"": ""positive""}",228.13469999891822,8.9559,193,65.34,8,148.283
+"Net interest income totaled EUR 15.9 mn , compared to EUR 15.6 mn a year earlier .",positive,neutral,"{""sentiment"": ""neutral""}",220.1706000014383,6.9624,174,61.687,8,146.685
+"The Hayward , Calif.-based target designs active , casual and dress footwear , as well as boots and sandals .",neutral,neutral,"{""sentiment"": ""neutral""}",232.73979999794392,8.4227,171,72.053,8,146.644
+"According to Finnish Scanfil 's founder and chairman of the board , Jorma J. Takanen , the company has to look for growth abroad .",neutral,negative,"{
+  ""sentiment"": ""negative""
+}",314.2389999993611,7.3974,180,62.476,13,239.162
+"As an alternative to the share exchange , Panostaja offers a full cash consideration at the value of 1.27 euro $ 1.7 per share .",neutral,negative,"{""sentiment"": ""negative""}",217.38439999899128,6.855,183,63.457,8,141.871
+"Mercator will use the software for its logistic , retail and wholesale operations in Slovenia and its other markets in southeastern Europe .",neutral,neutral,"{""sentiment"": ""neutral""}",216.10929999951622,7.3071,173,62.558,8,141.677
+"s business sectors are building construction , infrastructure construction and technical building services .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",312.78320000274107,8.3256,163,59.229,13,240.035
+A meeting of Glisten shareholders to vote on the bid will be held on 12 March .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",317.37190000058035,6.3204,169,61.41,13,244.291
+"Based on the first quarter result , existing order backlog and new order prospects , the company expects that full-year sales will contract by 25 % from 2008 , the gross margin will stay at a healthy level , and the operating profit margin will be lower than in 2008 due to lower sales volume .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",350.9732000020449,6.3528,216,101.745,13,238.0
+The figure does not include food exports from Finland .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",311.21969999730936,5.7765,159,59.516,13,240.628
+"The company generates net sales of about 600 mln euro $ 775.5 mln annually and employs 6,000 .",neutral,neutral,"{""sentiment"": ""neutral""}",264.2212999999174,8.9721,180,109.246,8,140.902
+"Finnish electronics contract manufacturer Scanfil had net sales of EUR 52.2 mn in the first quarter of 2007 , down from EUR 60.1 mn a year before .",negative,negative,"{""sentiment"": ""negative""}",257.52210000064224,7.9126,190,97.646,8,146.399
+"In the Czech Republic , the smaller profiling unit at Ostrava will be closed and the machinery will be gradually relocated to Ruukki 's bigger plants in Hungary , Poland and Romania by the end of the first quarter of 2009 .",neutral,negative,"{
+  ""sentiment"": ""negative""
+}",331.2827000008838,8.0806,200,77.818,13,240.294
+"Jeder Beta-Tester erh+ñlt kostenlos sechs Monate lang Updates und hat laut eigener Aussage die M+Âglichkeit , die finale Version zu beeinflussen .",neutral,positive,"{
+  ""sentiment"": ""positive""
+}",322.870599997259,7.9185,180,63.389,13,246.636
+"In Sweden , operating profit for the period under review totaled EUR 3.4 mn , up 30.8 % from the corresponding period in 2005 .",positive,positive,"{""sentiment"": ""positive""}",217.58950000003097,8.8678,185,63.347,8,140.517
+The share subscription period will expire on 30 September 2007 .,neutral,neutral,"{""sentiment"": ""neutral""}",213.63879999989877,6.3179,166,61.021,8,141.326
+"The market share of Volkswagen passenger cars in Finland was 10.1 percent , Audi had a market share of 3.1 percent and Seat 's share was 0.9 percent .",neutral,neutral,"{""sentiment"": ""neutral""}",214.2619999976887,7.3465,189,62.092,8,139.882
+Mr Jortikka is president of the base metal division of Outotec Oyj in Finland and is on the executive committee of Outotec .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",313.32520000069053,7.4323,177,61.88,13,239.236
+"The composite body is coated with a hard coating layer produced by thermal spraying , and the coating is ground . ''",neutral,neutral,"{""sentiment"": ""neutral""}",234.9322999980359,17.7806,171,61.777,8,149.786
+"Operating profit totalled EUR 83.0 mn , up from EUR 23.5 mn year-on-year .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",312.4845999991521,6.3107,174,61.558,13,239.211
+"In the first quarter of 2008 , Sacanfil 's net sales totalled EUR 50.0 mn and its operating profit EUR 4.7 mn .",neutral,neutral,"{""sentiment"": ""neutral""}",214.89740000106394,6.3648,187,62.4,8,140.769
+"Both operating profit and net sales for the 12-month period increased , respectively from EUR10 .5 m and EUR28 .8 m , as compared to the financial year 2004 .",positive,positive,"{""sentiment"": ""positive""}",218.62019999753102,8.3334,192,63.444,8,141.655
+The first group of customers to be trained will be paint-shop owners and their assistants .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",335.0501999993867,8.397,166,71.701,13,249.339
+"The offer of some 30 million shares aimed to raise more than  x20ac 500 million US$ 640 million , was expected to be completed by Oct. 9 , Outokumpu said .",neutral,positive,"{""sentiment"": ""positive""}",219.78450000096927,7.8004,198,65.19,8,141.771
+The parties have therefore agreed to leave Avena out of the deal .,neutral,negative,"{""sentiment"": ""negative""}",222.61129999969853,6.8295,163,70.503,8,140.711
+"Svyturys-Utenos Alus , which is controlled by the Nordic group Baltic Beverages Holding ( BBH ) , posted a 4.7-per-cent growth in beer sales for January-May to 46.22 million litres .",positive,positive,"{""sentiment"": ""positive""}",221.14240000155405,7.3808,200,65.974999,8,142.399
+"Finnair 's passenger load factor , which measures the number of sold seats as a share of all available seats , dropped by 1.3 percentage points to 76.7 % in September .",negative,negative,"{""sentiment"": ""negative""}",216.02680000069086,7.909,190,62.111,8,141.441
+"The 10,000-odd square metre plot that Stockmann has bought for the Nevsky Center shopping center is located on Nevsky Prospect , St Petersburg 's high street , next to the Vosstaniya Square underground station , in the immediate vicinity of Moscow Station .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",319.3819000007352,8.0626,207,65.956,13,240.134
+"Operating profit surged to EUR21m from EUR106 ,000 .",positive,positive,"{""sentiment"": ""positive""}",264.6848000003956,5.8152,167,104.535,8,149.348
+Construction is expected to be completed in the summer of 2011 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",313.8321999977052,6.3032,165,63.922,13,238.313
+"The money will be spread mainly over 2011 and 2012 , the company said .",neutral,neutral,"{""sentiment"": ""neutral""}",215.59139999953914,7.9111,172,61.186,8,141.43
+The total investment in 2006 and 2007 is expected to amount to about EUR75m .,neutral,neutral,"{""sentiment"": ""neutral""}",212.03389999936917,6.4146,175,60.833,8,139.859
+"Also , a six-year historic analysis is provided for these markets .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",311.03599999914877,6.8641,162,60.081,13,239.191
+Pharmaceutical market in Poland Global Research & Data Services published recently a market analysis about the pharmaceutical markets in Poland .,neutral,neutral,"{""sentiment"": ""neutral""}",215.32110000043758,6.3625,170,61.803,8,141.332
+"For the current year , Raute expects its net sales to increase and the operating result -- to be positive .",positive,positive,"{""sentiment"": ""positive""}",217.13660000023083,8.3459,171,62.902,8,140.568
+The first of the two project phases is expected to be completed by the end of 2012 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",312.8842000005534,8.3275,171,61.862,13,237.635
+Panostaja Oyj 's Board also decided at its organisational meeting held upon completion of the AGM to implement the AGM decision concerning Board member fees paid as shares in such a way that shares are transferred on a quarterly basis on the date following publication of the quarterly-annual report .,neutral,neutral,"{""sentiment"": ""neutral""}",219.35859999939566,6.9559,208,65.694,8,141.696
+"Net cash flow from operating activities was a negative EUR 3.1 mn , compared to EUR 23.3 mn in the corresponding period in 2009 .",negative,negative,"{""sentiment"": ""negative""}",253.84399999893503,6.4174,185,101.545,8,140.289
+"Elcoteq SE Stock Exchange Announcement February 4 , 2009 at 10.00 am ( EET ) Elcoteq will publish its financial statements bulletin 2008 on Wednesday , February 11 , at 9.00 am ( EET ) .",neutral,neutral,"{""sentiment"": ""neutral""}",220.90970000135712,8.0159,213,65.742,8,141.631
+One of the headboxes will be equipped with a modern consistency control system to ensure cross machine profile of the plasterboard .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",314.71529999907943,6.8473,173,62.829,13,239.444
+"The total floor area of the plant expansion is 29,000 square metres .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",359.34439999982715,6.2273,168,107.287,13,240.112
+Biohit already services many current Genesis customers and the customer base is expected to expand as a result of this agreement .,positive,positive,"{""sentiment"": ""positive""}",216.00539999781176,8.8932,172,61.156,8,140.927
+The company had net sales of EUR 19.8 mn and a pre-tax profit of EUR 1.8 mn in 2005 .,neutral,positive,"{""sentiment"": ""positive""}",217.3134000004211,8.3987,181,62.664,8,140.804
+"Operating profit was EUR 24.5 mn , up from EUR 23.0 mn .",positive,positive,"{""sentiment"": ""positive""}",212.12910000031115,6.3479,170,60.482,8,140.55
+"The company reported a profit of 800,000 euro ($ 1.2 mln)on the sale of its Varesvuo Partners sub-group and a loss of 400,000 euro $ 623,000 caused by the sale of its program production subsidiary Oy Filmiteollisuus Fine Ab .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",318.1330999977945,6.952,222,66.233,13,239.943
+"Following this increase Huhtamaki 's registered share capital is EUR360 .62 m and the number of shares outstanding is 106,063,320 .",neutral,neutral,"{""sentiment"": ""neutral""}",224.7639999986859,9.4799,190,62.917,8,147.18
+"The study evaluated the safety , tolerability and pharmacokinetics of repeated doses of intravenously administered antibody in 26 patients with active plaque psoriasis .",neutral,neutral,"{""sentiment"": ""neutral""}",214.9336000002222,6.4675,181,61.77,8,141.24
+Earnings per share EPS in 2005 decreased to EUR0 .66 from EUR1 .15 in 2004 .,negative,negative,"{""sentiment"": ""negative""}",254.53750000087894,8.5388,180,101.219,8,139.797
+"In April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",neutral,neutral,"{""sentiment"": ""neutral""}",217.61319999859552,8.0828,184,62.213,8,142.276
+"Biohit Oyj develops , manufactures and markets liquid handling products and diagnostic test systems for use in research , healthcare and industrial laboratories .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",322.327599998971,7.4911,175,61.769,13,247.589
+Pharmaceutical market in Czech Republic Global Research & Data Services published recently a market analysis about the pharmaceutical markets in Czech Republic .,neutral,neutral,"{""sentiment"": ""neutral""}",225.67870000057155,6.8714,172,71.916,8,141.154
+"Insurer Axa ( PAR : CS ) slid by 5.35 % to EUR 14.15 , after Citigroup and ING slashed their targets on the stock .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",316.0046000011789,7.911,187,63.433,13,239.524
+No decision on such sale of the now issued or existing treasury shares to YA Global has been made yet .,neutral,neutral,"{""sentiment"": ""neutral""}",215.34479999900213,6.3183,170,62.091,8,141.718
+"It generated an operating loss of EUR 96.3 mn , down from a profit of EUR 43.9 mn .",negative,negative,"{""sentiment"": ""negative""}",227.38960000060615,7.3687,176,74.096,8,141.004
+"Before Kemira 's installation NordAlu was producing 3,500 tons of liquid and solid aluminum waste per year .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",331.3460999997915,9.0348,176,73.014,13,244.446
+"The utility will also provide services related to electricity management , such as hedging trades and risk management and reporting .",neutral,neutral,"{""sentiment"": ""neutral""}",217.05279999878258,8.4318,171,62.134,8,141.117
+The value of the total investment is about EUR 600mn .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",351.71599999739556,8.3857,164,98.521,13,239.786
+"Operating loss of the Pulp & Paper Machinery unit was over EUR 3mn in September 2007 - August 2008 , compared to a profit of EUR 3.7 mn a year earlier .",negative,negative,"{""sentiment"": ""negative""}",213.82549999907496,6.4018,195,61.435,8,141.146
+"Swedish , Finnish and Danish listed companies are organized in three market cap segments , Nordic Large Cap , Mid Cap and Small Cap .",neutral,neutral,"{""sentiment"": ""neutral""}",250.27110000155517,6.4562,174,98.021,8,140.943
+"Tampere Science Parks is a Finnish company that owns , leases and builds office properties and it specialises in facilities for technology-oriented businesses .",neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",314.42100000276696,8.0163,176,62.078,13,239.381
+"Operating profit , excluding non-recurring items , totalled EUR 1.0 mn , down from EUR 1.6 mn .",negative,negative,"{""sentiment"": ""negative""}",257.27439999900525,8.4177,176,101.299,8,142.328
+Name of Company in which holdings have been acquired : Citycon Oyj 2 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",316.93779999841354,8.0516,166,61.061,13,242.77
+"The order also covers design services , hardware , software licences , as well as maintenance services over six years .",neutral,positive,"{""sentiment"": ""positive""}",216.82629999850178,6.959,170,63.288,8,141.564
+"Seventy-three of those also have more extensive training in products built on the latest ArchestrA technologies , such as the Wonderware System Platform .",neutral,positive,"{""sentiment"": ""positive""}",224.0600999975868,6.396,178,62.738,8,149.553
+"CapMan , with offices in Helsinki , Stockholm , Copenhagen and Oslo , manages Nordic buyout , mezzanine , technology , life science and real estate funds with approximately EUR2 .6 bn in total capital .",neutral,neutral,"{""sentiment"": ""neutral""}",219.24920000310522,6.8504,191,65.519999,8,140.922
+The agreement includes the entire process of managing Mercator 's supply chain in all regions where the company is currently present .,neutral,positive,"{""sentiment"": ""positive""}",217.45949999967706,9.0629,173,62.426,8,141.001
+Loss for the period totalled EUR 15.6 mn compared to a profit of EUR 6.3 mn in 2008 .,negative,negative,"{""sentiment"": ""negative""}",218.80610000152956,8.5218,180,62.042,8,143.051
+Pharmaceuticals group Orion Corp reported a fall in its third-quarter earnings that were hit by larger expenditures on R&D and marketing .,negative,negative,"{
+  ""sentiment"": ""negative""
+}",352.21130000354606,8.0396,173,63.147,13,275.259
+"Operating loss totalled EUR 4.0 mn , compared to a profit of EUR 8.6 mn in the second quarter of 2008 .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",381.12330000149086,9.6269,182,110.325,13,255.228
+Rubin says he expects Capman to announce 1-2 additional transactions in 2009 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",350.2976000017952,6.4572,170,67.986,13,259.233
+"Net sales surged by 18.5 % to EUR167 .8 m. Teleste said that EUR20 .4 m , or 12.2 % , of the sales came from the acquisitions made in 2009 .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",335.77409999998054,6.3276,202,70.658,13,251.123
+"Operating profit totalled EUR 9.6 mn , down from EUR 42.0 mn the year before .",negative,negative,"{""sentiment"": ""negative""}",267.0144000003347,5.8841,173,106.97,8,149.385
+Operating profit rose to EUR 13.1 mn from EUR 8.7 mn in the corresponding period in 2007 representing 7.7 % of net sales .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",316.3727999999537,6.9206,187,67.127,13,237.904
+10 February 2011 - Finnish media company Sanoma Oyj HEL : SAA1V said yesterday its 2010 net profit almost tripled to EUR297 .3 m from EUR107 .1 m for 2009 and announced a proposal for a raised payout .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",316.61929999972926,6.337,216,66.834,13,238.497
+"About 36 % of this came from Aspo Chemicals , 39 % from Aspo Shipping and 25 % from Aspo Systems .",neutral,neutral,"{""sentiment"": ""neutral""}",218.04150000025402,8.6102,181,63.54,8,140.54
+Terms of the acquisition were not disclosed .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",316.61439999879804,5.8152,157,59.721,13,246.057
+"The company 's operating income ( EBIT ) totalled EUR 0.0 mn , up from EUR -0.3 mn year-on-year .",positive,positive,"{""sentiment"": ""positive""}",226.66950000348152,6.8647,180,71.871,8,142.847
+The issuer is solely responsible for the content of this announcement .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",313.4580999976606,6.9848,161,59.506,13,241.801
+"ADPnews - Jul 17 , 2009 - Finland-based steel maker Rautaruukki Oyj Ruukki HEL : RTRKS said today it slipped to a net loss of EUR 184 million USD 259.7 m for the first half of 2009 from a net profit of EUR 2",negative,negative,"{""sentiment"": ""negative""}",217.94040000168025,5.888,224,65.875,8,141.069
+"In January-September 2007 , the group 's net sales from continuing operations rose to EUR 213.1 mn from EUR 172.6 mn in the corresponding period in 2006 .",positive,positive,"{""sentiment"": ""positive""}",217.77139999903738,7.5351,198,64.158,8,140.895
+The per-share subscription price of the shares subscribed with the option rights was EUR 1.35 .,neutral,neutral,"{
+  ""sentiment"": ""neutral""
+}",327.38439999957336,7.9509,170,75.551,13,238.758
+"Seven-month sales of Ragutis , which is controlled by the Finnish brewery Olvi , declined by 11.2 percent , to 15.41 million liters , and the company held 9.89 percent of the market .",negative,negative,"{
+  ""sentiment"": ""negative""
+}",321.50539999929606,6.9784,200,64.879,13,244.454
+"The acquired business main asset is a mobile authentication and signing solution , branded as Tectia MobileID , which provides authentication to web e-mail , SSL-VPN , MS SharePoint , Tectia Secure Solutions and other applications and resources .",neutral,neutral,"{""sentiment"": ""neutral""}",216.7881999994279,6.3813,196,62.715,8,142.231
+"Yara Suomi Ltd also provides nitrogen chemicals and technical nitrates to various sectors of industry , as well as products used in environmental protection .",neutral,neutral,"{""sentiment"": ""neutral""}",216.58620000016526,6.3255,177,62.295,8,142.617
+"Profit after taxes for the period was up to EUR0 .9 m , from EUR0 .01 m last year .",positive,positive,"{""sentiment"": ""positive""}",219.85620000123163,6.8663,174,65.678,8,142.191
+"( ADP News ) - Oct 1 , 2008 - Finnish consulting and engineering company Poyry Oyj ( OMX : POY1V ) said today it was awarded a EUR 5.2 million ( USD 7.4 m ) extension to their existing consultancy engineering contract with Venezuel",positive,positive,"{""sentiment"": ""positive""}",229.74410000097123,8.3157,212,74.11,8,142.161
+The order was valued at over EUR15m .,neutral,positive,"{
+  ""sentiment"": ""positive""
+}",313.14040000142995,7.8937,160,60.674,13,239.456
+"The market value of one crane is some USD6m , reported the Finnish news agency STT .",neutral,neutral,"{""sentiment"": ""neutral""}",219.407600001432,9.0413,169,63.977,8,141.078
+The company moved to an operating profit of EUR10 .9 m versus an operating loss of EUR15 .3 m. It also turned to EPS of EUR0 .08 versus loss per share of EUR0 .04 .,positive,positive,"{
+  ""sentiment"": ""positive""
+}",337.58769999985816,7.8217,197,75.119,13,249.73
+"Cargo traffic fell 1 % year-on-year to 8,561 tonnes in September 2009 .",negative,negative,"{""sentiment"": ""negative""}",266.40469999983907,6.3128,174,104.354,8,150.189
+"The maximum obligated total trades per day is ISK 400,000,000 market value .",neutral,neutral,"{""sentiment"": ""neutral""}",253.11499999952503,6.7599,174,100.56,8,140.426
+Vacon recently announced plans to build its North American headquarters at 5 Business Park in Chambersburg .,neutral,neutral,"{""sentiment"": ""neutral""}",216.5208000005805,6.3125,169,62.016,8,142.985
+"Citigroup , Inc ( NYSE : C ) has announced that its Global Transaction Services ( GTS ) business has been awarded a new mandate by Finland-based Pohjola Bank Group .",positive,positive,"{
+  ""sentiment"": ""positive""
+}",322.9139000031864,9.1473,186,66.565,13,239.928
+"The works will include the laying of natural stone pavements and the installation of underground heating , and surface water drainage systems .",neutral,neutral,"{""sentiment"": ""neutral""}",218.34640000088257,7.397,173,63.189,8,142.694
